@@ -1,0 +1,12 @@
+torch
+transformers>=4.46
+accelerate>=1.0
+sentencepiece
+seqeval
+scikit-learn
+numpy
+pandas
+matplotlib
+jupyter
+pytest
+protobuf
