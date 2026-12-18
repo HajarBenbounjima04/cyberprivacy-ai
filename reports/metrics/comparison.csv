@@ -1,0 +1,5 @@
+modèle,split,P,R,F1
+distilbert_multi,test,0.9993,0.9993,0.9993
+distilbert_multi,test_ood,0.6394,0.706,0.671
+distilcamembert,test,1.0,1.0,1.0
+distilcamembert,test_ood,0.6141,0.7198,0.6628

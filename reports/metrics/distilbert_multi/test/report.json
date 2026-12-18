@@ -1,0 +1,98 @@
+{
+  "ADRESSE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 109.0
+  },
+  "CARTE_BANCAIRE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 48.0
+  },
+  "CIN": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 66.0
+  },
+  "CNSS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 35.0
+  },
+  "DATE_NAISSANCE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 82.0
+  },
+  "EMAIL": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 125.0
+  },
+  "IBAN": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 75.0
+  },
+  "IP": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 32.0
+  },
+  "MEDICAL": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 147.0
+  },
+  "NOM": {
+    "precision": 0.9975186104218362,
+    "recall": 0.9975186104218362,
+    "f1-score": 0.9975186104218362,
+    "support": 403.0
+  },
+  "PASSEPORT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 26.0
+  },
+  "PLAQUE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 39.0
+  },
+  "TELEPHONE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 157.0
+  },
+  "micro avg": {
+    "precision": 0.9992559523809523,
+    "recall": 0.9992559523809523,
+    "f1-score": 0.9992559523809523,
+    "support": 1344.0
+  },
+  "macro avg": {
+    "precision": 0.9998091238786029,
+    "recall": 0.9998091238786029,
+    "f1-score": 0.9998091238786029,
+    "support": 1344.0
+  },
+  "weighted avg": {
+    "precision": 0.9992559523809523,
+    "recall": 0.9992559523809523,
+    "f1-score": 0.9992559523809523,
+    "support": 1344.0
+  }
+}

@@ -1,0 +1,1439 @@
+id,erreur,type,span,texte
+test_ood-00000,FN_manque,MEDICAL,insuffisance rénale,Résultat d'analyse pour SAIDI Leila : insuffisance rénale confirmé. Prochain contrôle à Marrakech le 03/02/2023.
+test_ood-00000,FP_en_trop,MEDICAL,insuffisance rénale confirmé,Résultat d'analyse pour SAIDI Leila : insuffisance rénale confirmé. Prochain contrôle à Marrakech le 03/02/2023.
+test_ood-00001,FN_manque,CNSS,324451956,"Patient => Saad Saidi | Né le 18 juin 1975 | Adresse => 68 rue des Orangers, Maârif, 10044 Rabat | Dossier 324451956"
+test_ood-00001,FP_en_trop,CARTE_BANCAIRE,324451956,"Patient => Saad Saidi | Né le 18 juin 1975 | Adresse => 68 rue des Orangers, Maârif, 10044 Rabat | Dossier 324451956"
+test_ood-00003,FN_manque,CNSS,440107488,"Patient => Mohamed Naciri | Né le 10/09/1964 | Adresse => 74 rue de la Liberté, Les Orangers, 14023 Kénitra | Dossier 440107488"
+test_ood-00003,FP_en_trop,CARTE_BANCAIRE,440107488,"Patient => Mohamed Naciri | Né le 10/09/1964 | Adresse => 74 rue de la Liberté, Les Orangers, 14023 Kénitra | Dossier 440107488"
+test_ood-00005,FN_manque,CNSS,374246925,"Patient => Nawal Naciri | Né le 10 juin 1959 | Adresse => 221 rue Moulay Youssef, Agdal, 60049 Oujda | Dossier 374246925"
+test_ood-00005,FP_en_trop,TELEPHONE,42469,"Patient => Nawal Naciri | Né le 10 juin 1959 | Adresse => 221 rue Moulay Youssef, Agdal, 60049 Oujda | Dossier 374246925"
+test_ood-00005,FP_en_trop,CARTE_BANCAIRE,37,"Patient => Nawal Naciri | Né le 10 juin 1959 | Adresse => 221 rue Moulay Youssef, Agdal, 60049 Oujda | Dossier 374246925"
+test_ood-00005,FP_en_trop,CARTE_BANCAIRE,25,"Patient => Nawal Naciri | Né le 10 juin 1959 | Adresse => 221 rue Moulay Youssef, Agdal, 60049 Oujda | Dossier 374246925"
+test_ood-00006,FN_manque,TELEPHONE,+212 6 63 10 00 29,nom=Soukaina Saidi; mail=soukaina_naciri@protonmail.com; tel=+212 6 63 10 00 29; ville=Kénitra
+test_ood-00006,FP_en_trop,TELEPHONE,=+212 6 63 10 00 29,nom=Soukaina Saidi; mail=soukaina_naciri@protonmail.com; tel=+212 6 63 10 00 29; ville=Kénitra
+test_ood-00006,FP_en_trop,EMAIL,=,nom=Soukaina Saidi; mail=soukaina_naciri@protonmail.com; tel=+212 6 63 10 00 29; ville=Kénitra
+test_ood-00007,FN_manque,TELEPHONE,+212 5 37 33 76 70,nom=Hugo Laurent; mail=yassine.saidi@entreprise.ma; tel=+212 5 37 33 76 70; ville=Oujda
+test_ood-00007,FP_en_trop,ADRESSE,Oujda,nom=Hugo Laurent; mail=yassine.saidi@entreprise.ma; tel=+212 5 37 33 76 70; ville=Oujda
+test_ood-00007,FP_en_trop,EMAIL,=,nom=Hugo Laurent; mail=yassine.saidi@entreprise.ma; tel=+212 5 37 33 76 70; ville=Oujda
+test_ood-00007,FP_en_trop,TELEPHONE,=+212 5 37 33 76 70,nom=Hugo Laurent; mail=yassine.saidi@entreprise.ma; tel=+212 5 37 33 76 70; ville=Oujda
+test_ood-00011,FN_manque,PASSEPORT,LF4637611,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FN_manque,CARTE_BANCAIRE,4817978183645326,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FN_manque,CIN,J45118,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FP_en_trop,CIN,J,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FP_en_trop,IBAN,F4637611,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FP_en_trop,IBAN,4817978183645326,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FP_en_trop,IBAN,45118,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00011,FP_en_trop,CIN,L,"ID: J45118
+PASS: LF4637611
+IBAN: MA95866713476182522257548020
+CARTE: 4817978183645326"
+test_ood-00012,FN_manque,TELEPHONE,+212 5 97 62 49 55,nom=Kenza Saidi; mail=yassinelaurent40@protonmail.com; tel=+212 5 97 62 49 55; ville=Oujda
+test_ood-00012,FP_en_trop,ADRESSE,Oujda,nom=Kenza Saidi; mail=yassinelaurent40@protonmail.com; tel=+212 5 97 62 49 55; ville=Oujda
+test_ood-00012,FP_en_trop,EMAIL,=,nom=Kenza Saidi; mail=yassinelaurent40@protonmail.com; tel=+212 5 97 62 49 55; ville=Oujda
+test_ood-00012,FP_en_trop,TELEPHONE,=+212 5 97 62 49 55,nom=Kenza Saidi; mail=yassinelaurent40@protonmail.com; tel=+212 5 97 62 49 55; ville=Oujda
+test_ood-00013,FN_manque,TELEPHONE,05 24 53 95 91,"slt c moi Antoine Tounsi, mon num c 05 24 53 95 91 stp rappelle moi"
+test_ood-00013,FP_en_trop,TELEPHONE,05 24 53 95 91 st,"slt c moi Antoine Tounsi, mon num c 05 24 53 95 91 stp rappelle moi"
+test_ood-00015,FN_manque,PASSEPORT,JT8876865,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FN_manque,CARTE_BANCAIRE,4231-4202-6998-8401,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FN_manque,CIN,RT693734,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FP_en_trop,CIN,RT,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FP_en_trop,IBAN,T8876865,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FP_en_trop,IBAN,4231-4202-6998-8401,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FP_en_trop,IBAN,693734,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00015,FP_en_trop,CIN,J,"ID: RT693734
+PASS: JT8876865
+IBAN: MA69042878956690281759414737
+CARTE: 4231-4202-6998-8401"
+test_ood-00016,FN_manque,PASSEPORT,XS2621850,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FN_manque,CARTE_BANCAIRE,4421219033807826,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FN_manque,CIN,F114049,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FP_en_trop,CIN,F,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FP_en_trop,IBAN,S2621850,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FP_en_trop,IBAN,4421219033807826,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FP_en_trop,IBAN,114049,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00016,FP_en_trop,CIN,X,"ID: F114049
+PASS: XS2621850
+IBAN: MA82862347816224868465260604
+CARTE: 4421219033807826"
+test_ood-00020,FN_manque,CIN,DZ13949,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FN_manque,PASSEPORT,YX0072353,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FN_manque,CARTE_BANCAIRE,5659-3448-1064-9421,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FP_en_trop,IBAN,0072353,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FP_en_trop,IBAN,5659-3448-1064-9421,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FP_en_trop,CIN,DZ1,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FP_en_trop,CIN,YX,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00020,FP_en_trop,IBAN,3949,"ID: DZ13949
+PASS: YX0072353
+IBAN: FR5469602671884843652307645
+CARTE: 5659-3448-1064-9421"
+test_ood-00023,FN_manque,CIN,R02340,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FN_manque,PASSEPORT,PQ9522300,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FN_manque,CARTE_BANCAIRE,4956 5813 3528 3003,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FP_en_trop,PASSEPORT,Q,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FP_en_trop,CIN,R02,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FP_en_trop,CIN,P,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FP_en_trop,PASSEPORT,340,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FP_en_trop,IBAN,9522300,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00023,FP_en_trop,IBAN,4956 5813 3528 3003,"ID: R02340
+PASS: PQ9522300
+IBAN: FR04 7132 6798 7855 6600 2253 435
+CARTE: 4956 5813 3528 3003"
+test_ood-00024,FN_manque,CNSS,550727063,"Patient => A. Naciri | Né le 1979-01-16 | Adresse => 42 boulevard Mohammed V, Californie, 60097 Oujda | Dossier 550727063"
+test_ood-00024,FP_en_trop,CNSS,0727063,"Patient => A. Naciri | Né le 1979-01-16 | Adresse => 42 boulevard Mohammed V, Californie, 60097 Oujda | Dossier 550727063"
+test_ood-00024,FP_en_trop,CARTE_BANCAIRE,55,"Patient => A. Naciri | Né le 1979-01-16 | Adresse => 42 boulevard Mohammed V, Californie, 60097 Oujda | Dossier 550727063"
+test_ood-00027,FN_manque,CNSS,495808259,"Patient => LAURENT Karim | Né le 18/11/1987 | Adresse => 238 boulevard d'Anfa, Gauthier, 80095 Agadir | Dossier 495808259"
+test_ood-00027,FP_en_trop,CARTE_BANCAIRE,95808259,"Patient => LAURENT Karim | Né le 18/11/1987 | Adresse => 238 boulevard d'Anfa, Gauthier, 80095 Agadir | Dossier 495808259"
+test_ood-00027,FP_en_trop,TELEPHONE,4,"Patient => LAURENT Karim | Né le 18/11/1987 | Adresse => 238 boulevard d'Anfa, Gauthier, 80095 Agadir | Dossier 495808259"
+test_ood-00028,FN_manque,MEDICAL,asthme,Résultat d'analyse pour LAURENT Camille : asthme confirmé. Prochain contrôle à Paris le 20/04/2024.
+test_ood-00028,FP_en_trop,MEDICAL,asthme confirmé,Résultat d'analyse pour LAURENT Camille : asthme confirmé. Prochain contrôle à Paris le 20/04/2024.
+test_ood-00029,FN_manque,PASSEPORT,GB7437480,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00029,FN_manque,CARTE_BANCAIRE,5118523880012629,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00029,FN_manque,CIN,O109282,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00029,FP_en_trop,CIN,O,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00029,FP_en_trop,IBAN,GB7437480,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00029,FP_en_trop,IBAN,109282,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00029,FP_en_trop,IBAN,5118523880012629,"ID: O109282
+PASS: GB7437480
+IBAN: FR46 0058 9513 6160 4332 3110 048
+CARTE: 5118523880012629"
+test_ood-00034,FN_manque,TELEPHONE,+212 6 08 23 35 66,"slt c moi Leila Saidi, mon num c +212 6 08 23 35 66 stp rappelle moi"
+test_ood-00034,FP_en_trop,TELEPHONE,+212 6 08 23 35 66 st,"slt c moi Leila Saidi, mon num c +212 6 08 23 35 66 stp rappelle moi"
+test_ood-00036,FN_manque,TELEPHONE,0783014122,"slt c moi Aicha Tounsi, mon num c 0783014122 stp rappelle moi"
+test_ood-00036,FP_en_trop,TELEPHONE,0783014122 st,"slt c moi Aicha Tounsi, mon num c 0783014122 stp rappelle moi"
+test_ood-00037,FP_en_trop,IBAN,2,"Merci de rembourser 24224 € sur MA65 6461 5681 7653 9926 4158 0839. Cordialement, TOUNSI Thomas"
+test_ood-00039,FN_manque,CNSS,980649928,"Patient => Anas Tounsi | Né le 5 mai 2001 | Adresse => 249 rue Ibn Battouta, Californie, 40075 Marrakech | Dossier 980649928"
+test_ood-00039,FP_en_trop,CARTE_BANCAIRE,980649928,"Patient => Anas Tounsi | Né le 5 mai 2001 | Adresse => 249 rue Ibn Battouta, Californie, 40075 Marrakech | Dossier 980649928"
+test_ood-00040,FN_manque,PASSEPORT,II7934010,"ID: L200352
+PASS: II7934010
+IBAN: MA33781892230383308755496925
+CARTE: 4944 1050 6133 0765"
+test_ood-00040,FN_manque,CARTE_BANCAIRE,4944 1050 6133 0765,"ID: L200352
+PASS: II7934010
+IBAN: MA33781892230383308755496925
+CARTE: 4944 1050 6133 0765"
+test_ood-00040,FP_en_trop,IBAN,4944 1050 6133 0765,"ID: L200352
+PASS: II7934010
+IBAN: MA33781892230383308755496925
+CARTE: 4944 1050 6133 0765"
+test_ood-00040,FP_en_trop,CIN,II,"ID: L200352
+PASS: II7934010
+IBAN: MA33781892230383308755496925
+CARTE: 4944 1050 6133 0765"
+test_ood-00040,FP_en_trop,IBAN,7934010,"ID: L200352
+PASS: II7934010
+IBAN: MA33781892230383308755496925
+CARTE: 4944 1050 6133 0765"
+test_ood-00043,FN_manque,CNSS,326822938,"Patient => Samira Saidi | Né le 1982-10-23 | Adresse => 202 rue Al Massira, Agdal, 90028 Tanger | Dossier 326822938"
+test_ood-00043,FP_en_trop,CARTE_BANCAIRE,326822938,"Patient => Samira Saidi | Né le 1982-10-23 | Adresse => 202 rue Al Massira, Agdal, 90028 Tanger | Dossier 326822938"
+test_ood-00045,FN_manque,MEDICAL,cancer du sein,Résultat d'analyse pour Imane Naciri : cancer du sein confirmé. Prochain contrôle à Meknès le 09/01/2023.
+test_ood-00045,FP_en_trop,MEDICAL,cancer du sein confirmé,Résultat d'analyse pour Imane Naciri : cancer du sein confirmé. Prochain contrôle à Meknès le 09/01/2023.
+test_ood-00046,FN_manque,PASSEPORT,TY3878529,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FN_manque,CARTE_BANCAIRE,4268 2672 0533 6823,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FN_manque,CIN,PS73225,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FP_en_trop,CIN,PS,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FP_en_trop,IBAN,TY3878529,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FP_en_trop,IBAN,4268 2672 0533 6823,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FP_en_trop,IBAN,73225,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00046,FP_en_trop,CIN,,"ID: PS73225
+PASS: TY3878529
+IBAN: MA59 8675 5177 4421 4798 7714 5819
+CARTE: 4268 2672 0533 6823"
+test_ood-00047,FP_en_trop,IBAN,21,"Merci de rembourser 9921 € sur MA63 0908 3087 5402 5066 5357 5690. Cordialement, Hamza Tounsi"
+test_ood-00048,FN_manque,CNSS,821780493,"Patient => TOUNSI Hind | Né le 15/09/1986 | Adresse => 27 boulevard Mohammed V, Guéliz, 14049 Kénitra | Dossier 821780493"
+test_ood-00048,FP_en_trop,TELEPHONE,821780493,"Patient => TOUNSI Hind | Né le 15/09/1986 | Adresse => 27 boulevard Mohammed V, Guéliz, 14049 Kénitra | Dossier 821780493"
+test_ood-00049,FN_manque,TELEPHONE,+212571548720,nom=Ghita Laurent; mail=mehdi.saidi@menara.ma; tel=+212571548720; ville=Tanger
+test_ood-00049,FP_en_trop,EMAIL,=,nom=Ghita Laurent; mail=mehdi.saidi@menara.ma; tel=+212571548720; ville=Tanger
+test_ood-00049,FP_en_trop,TELEPHONE,=+212571548720,nom=Ghita Laurent; mail=mehdi.saidi@menara.ma; tel=+212571548720; ville=Tanger
+test_ood-00050,FN_manque,CNSS,179461667,"Patient => Rachid Laurent | Né le 19/10/1962 | Adresse => 145 avenue Hassan II, Hay Riad, 90091 Tanger | Dossier 179461667"
+test_ood-00050,FP_en_trop,CNSS,9461667,"Patient => Rachid Laurent | Né le 19/10/1962 | Adresse => 145 avenue Hassan II, Hay Riad, 90091 Tanger | Dossier 179461667"
+test_ood-00050,FP_en_trop,CARTE_BANCAIRE,17,"Patient => Rachid Laurent | Né le 19/10/1962 | Adresse => 145 avenue Hassan II, Hay Riad, 90091 Tanger | Dossier 179461667"
+test_ood-00052,FN_manque,PASSEPORT,HR8648785,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FN_manque,CIN,VW78983,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FN_manque,CARTE_BANCAIRE,5733 7179 2149 0258,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FP_en_trop,IBAN,HR8648785,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FP_en_trop,IBAN,5733 7179 2149 0258,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FP_en_trop,CIN,VW,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FP_en_trop,CIN,,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00052,FP_en_trop,IBAN,78983,"ID: VW78983
+PASS: HR8648785
+IBAN: MA97585233959146746829636452
+CARTE: 5733 7179 2149 0258"
+test_ood-00055,FN_manque,CARTE_BANCAIRE,4912-9420-5547-7212,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FN_manque,CIN,KW84792,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FN_manque,PASSEPORT,YF7362804,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FP_en_trop,IBAN,F7362804,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FP_en_trop,IBAN,4912-9420-5547-7212,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FP_en_trop,CIN,KW,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FP_en_trop,CIN,Y,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00055,FP_en_trop,IBAN,84792,"ID: KW84792
+PASS: YF7362804
+IBAN: MA83 9528 3561 0584 2714 3291 8510
+CARTE: 4912-9420-5547-7212"
+test_ood-00056,FN_manque,CNSS,514908871,"Patient => A. Naciri | Né le 21 mai 1947 | Adresse => 114 boulevard d'Anfa, Océan, 50008 Meknès | Dossier 514908871"
+test_ood-00056,FP_en_trop,TELEPHONE,514908871,"Patient => A. Naciri | Né le 21 mai 1947 | Adresse => 114 boulevard d'Anfa, Océan, 50008 Meknès | Dossier 514908871"
+test_ood-00057,FP_en_trop,IBAN,3659,"Merci de rembourser 13659 € sur MA87 5908 3926 9495 7042 6386 5136. Cordialement, Houda Laurent"
+test_ood-00058,FN_manque,TELEPHONE,+212 6 69 13 39 82,"slt c moi SAIDI Driss, mon num c +212 6 69 13 39 82 stp rappelle moi"
+test_ood-00058,FP_en_trop,TELEPHONE,+212 6 69 13 39 82 st,"slt c moi SAIDI Driss, mon num c +212 6 69 13 39 82 stp rappelle moi"
+test_ood-00059,FN_manque,PASSEPORT,KL4863167,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FN_manque,CARTE_BANCAIRE,4957 6890 9432 1366,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FN_manque,CIN,G341916,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FP_en_trop,CIN,G,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FP_en_trop,IBAN,L4863167,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FP_en_trop,IBAN,4957 6890 9432 1366,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FP_en_trop,IBAN,341916,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00059,FP_en_trop,CIN,K,"ID: G341916
+PASS: KL4863167
+IBAN: MA87445343738375625734370829
+CARTE: 4957 6890 9432 1366"
+test_ood-00060,FN_manque,CARTE_BANCAIRE,5675166902078551,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00060,FN_manque,PASSEPORT,SO4056364,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00060,FN_manque,CIN,M202835,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00060,FP_en_trop,CIN,M,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00060,FP_en_trop,IBAN,SO4056364,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00060,FP_en_trop,IBAN,5675166902078551,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00060,FP_en_trop,IBAN,202835,"ID: M202835
+PASS: SO4056364
+IBAN: MA24113146643251498904775836
+CARTE: 5675166902078551"
+test_ood-00062,FN_manque,TELEPHONE,+212 5 16 12 34 61,"slt c moi Hajar Saidi, mon num c +212 5 16 12 34 61 stp rappelle moi"
+test_ood-00062,FP_en_trop,TELEPHONE,+212 5 16 12 34 61 st,"slt c moi Hajar Saidi, mon num c +212 5 16 12 34 61 stp rappelle moi"
+test_ood-00066,FN_manque,CNSS,441057005,"Patient => Omar Naciri | Né le 22/11/1996 | Adresse => 56 avenue Hassan II, Californie, 40036 Marrakech | Dossier 441057005"
+test_ood-00066,FP_en_trop,CARTE_BANCAIRE,441057005,"Patient => Omar Naciri | Né le 22/11/1996 | Adresse => 56 avenue Hassan II, Californie, 40036 Marrakech | Dossier 441057005"
+test_ood-00069,FN_manque,TELEPHONE,+212659327814,"slt c moi SAIDI Rim, mon num c +212659327814 stp rappelle moi"
+test_ood-00069,FP_en_trop,TELEPHONE,+212659327814 st,"slt c moi SAIDI Rim, mon num c +212659327814 stp rappelle moi"
+test_ood-00070,FN_manque,CNSS,029529265,"Patient => Sara Saidi | Né le 18 avril 1968 | Adresse => 11 rue des Orangers, Bourgogne, 69039 Lyon | Dossier 029529265"
+test_ood-00070,FP_en_trop,TELEPHONE,029529265,"Patient => Sara Saidi | Né le 18 avril 1968 | Adresse => 11 rue des Orangers, Bourgogne, 69039 Lyon | Dossier 029529265"
+test_ood-00071,FN_manque,CNSS,251930102,"Patient => LAURENT Khadija | Né le 09/12/1963 | Adresse => 164 rue Ibn Sina, Hay Riad, 80038 Agadir | Dossier 251930102"
+test_ood-00071,FP_en_trop,TELEPHONE,1930,"Patient => LAURENT Khadija | Né le 09/12/1963 | Adresse => 164 rue Ibn Sina, Hay Riad, 80038 Agadir | Dossier 251930102"
+test_ood-00071,FP_en_trop,CARTE_BANCAIRE,102,"Patient => LAURENT Khadija | Né le 09/12/1963 | Adresse => 164 rue Ibn Sina, Hay Riad, 80038 Agadir | Dossier 251930102"
+test_ood-00071,FP_en_trop,CARTE_BANCAIRE,25,"Patient => LAURENT Khadija | Né le 09/12/1963 | Adresse => 164 rue Ibn Sina, Hay Riad, 80038 Agadir | Dossier 251930102"
+test_ood-00073,FN_manque,TELEPHONE,+212 5 67 18 69 77,nom=LAURENT Ghita; mail=khadija.naciri@yahoo.fr; tel=+212 5 67 18 69 77; ville=Oujda
+test_ood-00073,FP_en_trop,ADRESSE,Oujda,nom=LAURENT Ghita; mail=khadija.naciri@yahoo.fr; tel=+212 5 67 18 69 77; ville=Oujda
+test_ood-00073,FP_en_trop,TELEPHONE,=+212 5 67 18 69 77,nom=LAURENT Ghita; mail=khadija.naciri@yahoo.fr; tel=+212 5 67 18 69 77; ville=Oujda
+test_ood-00073,FP_en_trop,EMAIL,=,nom=LAURENT Ghita; mail=khadija.naciri@yahoo.fr; tel=+212 5 67 18 69 77; ville=Oujda
+test_ood-00075,FN_manque,CARTE_BANCAIRE,5025 1997 0984 1977,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FN_manque,PASSEPORT,GH9183936,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FN_manque,CIN,C582444,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FP_en_trop,CIN,C,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FP_en_trop,IBAN,H9183936,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FP_en_trop,IBAN,5025 1997 0984 1977,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FP_en_trop,IBAN,582444,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00075,FP_en_trop,CIN,G,"ID: C582444
+PASS: GH9183936
+IBAN: MA29 4262 1422 9216 0931 3065 2485
+CARTE: 5025 1997 0984 1977"
+test_ood-00076,FN_manque,PASSEPORT,KK0267875,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FN_manque,CIN,G767193,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FN_manque,CARTE_BANCAIRE,4935-5229-8395-0911,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FP_en_trop,CIN,G,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FP_en_trop,IBAN,KK0267875,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FP_en_trop,IBAN,4935-5229-8395-0911,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FP_en_trop,IBAN,767193,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00076,FP_en_trop,CIN,,"ID: G767193
+PASS: KK0267875
+IBAN: FR28 2272 4012 2847 4287 5925 990
+CARTE: 4935-5229-8395-0911"
+test_ood-00079,FN_manque,CARTE_BANCAIRE,4070 3473 5536 5547,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FN_manque,PASSEPORT,IO0412340,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FN_manque,CIN,DK31910,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FP_en_trop,IBAN,0412340,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FP_en_trop,CIN,IO,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FP_en_trop,IBAN,4070 3473 5536 5547,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FP_en_trop,CIN,DK319,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00079,FP_en_trop,IBAN,10,"ID: DK31910
+PASS: IO0412340
+IBAN: MA10 0275 3866 8850 2844 0844 5177
+CARTE: 4070 3473 5536 5547"
+test_ood-00082,FN_manque,EMAIL,imane_laurent29@entreprise.ma,nom=Reda Saidi; mail=imane_laurent29@entreprise.ma; tel=+212774830834; ville=Paris
+test_ood-00082,FN_manque,TELEPHONE,+212774830834,nom=Reda Saidi; mail=imane_laurent29@entreprise.ma; tel=+212774830834; ville=Paris
+test_ood-00082,FP_en_trop,EMAIL,=imane_laurent29@entreprise.ma,nom=Reda Saidi; mail=imane_laurent29@entreprise.ma; tel=+212774830834; ville=Paris
+test_ood-00082,FP_en_trop,TELEPHONE,=+212774830834,nom=Reda Saidi; mail=imane_laurent29@entreprise.ma; tel=+212774830834; ville=Paris
+test_ood-00083,FN_manque,CNSS,393432907,"Patient => SAIDI Khadija | Né le 4 janvier 1984 | Adresse => 52 avenue Allal Ben Abdellah, Californie, 10093 Rabat | Dossier 393432907"
+test_ood-00083,FP_en_trop,CARTE_BANCAIRE,07,"Patient => SAIDI Khadija | Né le 4 janvier 1984 | Adresse => 52 avenue Allal Ben Abdellah, Californie, 10093 Rabat | Dossier 393432907"
+test_ood-00083,FP_en_trop,CARTE_BANCAIRE,3,"Patient => SAIDI Khadija | Né le 4 janvier 1984 | Adresse => 52 avenue Allal Ben Abdellah, Californie, 10093 Rabat | Dossier 393432907"
+test_ood-00083,FP_en_trop,CNSS,934329,"Patient => SAIDI Khadija | Né le 4 janvier 1984 | Adresse => 52 avenue Allal Ben Abdellah, Californie, 10093 Rabat | Dossier 393432907"
+test_ood-00084,FN_manque,PASSEPORT,PU8617284,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00084,FN_manque,CIN,J123957,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00084,FN_manque,CARTE_BANCAIRE,5590029045921529,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00084,FP_en_trop,CIN,J,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00084,FP_en_trop,IBAN,PU8617284,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00084,FP_en_trop,IBAN,5590029045921529,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00084,FP_en_trop,IBAN,123957,"ID: J123957
+PASS: PU8617284
+IBAN: MA65890276687761087349528909
+CARTE: 5590029045921529"
+test_ood-00085,FN_manque,TELEPHONE,+212500113997,nom=SAIDI Omar; mail=ghitasaidi@entreprise.ma; tel=+212500113997; ville=Casablanca
+test_ood-00085,FP_en_trop,EMAIL,=,nom=SAIDI Omar; mail=ghitasaidi@entreprise.ma; tel=+212500113997; ville=Casablanca
+test_ood-00085,FP_en_trop,TELEPHONE,=+212500113997,nom=SAIDI Omar; mail=ghitasaidi@entreprise.ma; tel=+212500113997; ville=Casablanca
+test_ood-00087,FN_manque,TELEPHONE,+212 7 02 10 39 08,nom=Mehdi Tounsi; mail=walid.laurent@gmail.com; tel=+212 7 02 10 39 08; ville=Casablanca
+test_ood-00087,FP_en_trop,EMAIL,=,nom=Mehdi Tounsi; mail=walid.laurent@gmail.com; tel=+212 7 02 10 39 08; ville=Casablanca
+test_ood-00087,FP_en_trop,TELEPHONE,=+212 7 02 10 39 08,nom=Mehdi Tounsi; mail=walid.laurent@gmail.com; tel=+212 7 02 10 39 08; ville=Casablanca
+test_ood-00088,FN_manque,MEDICAL,Metformine 850 mg,Résultat d'analyse pour L. Tounsi : Metformine 850 mg confirmé. Prochain contrôle à Lyon le 23/02/2026.
+test_ood-00088,FP_en_trop,MEDICAL,Metformine 850 mg confirmé,Résultat d'analyse pour L. Tounsi : Metformine 850 mg confirmé. Prochain contrôle à Lyon le 23/02/2026.
+test_ood-00089,FN_manque,CNSS,912411815,"Patient => A. Naciri | Né le 1999-09-06 | Adresse => 153 rue Al Massira, Souissi, 40054 Marrakech | Dossier 912411815"
+test_ood-00089,FP_en_trop,TELEPHONE,9124118,"Patient => A. Naciri | Né le 1999-09-06 | Adresse => 153 rue Al Massira, Souissi, 40054 Marrakech | Dossier 912411815"
+test_ood-00089,FP_en_trop,CARTE_BANCAIRE,15,"Patient => A. Naciri | Né le 1999-09-06 | Adresse => 153 rue Al Massira, Souissi, 40054 Marrakech | Dossier 912411815"
+test_ood-00090,FN_manque,TELEPHONE,0561861043,"slt c moi SAIDI Hajar, mon num c 0561861043 stp rappelle moi"
+test_ood-00090,FP_en_trop,TELEPHONE,0561861043 st,"slt c moi SAIDI Hajar, mon num c 0561861043 stp rappelle moi"
+test_ood-00091,FN_manque,TELEPHONE,0718569632,"slt c moi Soukaina Laurent, mon num c 0718569632 stp rappelle moi"
+test_ood-00091,FP_en_trop,TELEPHONE,0718569632 st,"slt c moi Soukaina Laurent, mon num c 0718569632 stp rappelle moi"
+test_ood-00093,FP_en_trop,ADRESSE,Lyon,nom=Nicolas Saidi; mail=omar_saidi99@outlook.com; tel=+212743394657; ville=Lyon
+test_ood-00093,FP_en_trop,TELEPHONE,=,nom=Nicolas Saidi; mail=omar_saidi99@outlook.com; tel=+212743394657; ville=Lyon
+test_ood-00093,FP_en_trop,EMAIL,=,nom=Nicolas Saidi; mail=omar_saidi99@outlook.com; tel=+212743394657; ville=Lyon
+test_ood-00096,FN_manque,TELEPHONE,07 11 64 00 54,nom=Ilyas Laurent; mail=hugo.laurent@gmail.com; tel=07 11 64 00 54; ville=Marrakech
+test_ood-00096,FP_en_trop,EMAIL,=,nom=Ilyas Laurent; mail=hugo.laurent@gmail.com; tel=07 11 64 00 54; ville=Marrakech
+test_ood-00096,FP_en_trop,TELEPHONE,tel,nom=Ilyas Laurent; mail=hugo.laurent@gmail.com; tel=07 11 64 00 54; ville=Marrakech
+test_ood-00096,FP_en_trop,TELEPHONE,=07 11 64 00 54,nom=Ilyas Laurent; mail=hugo.laurent@gmail.com; tel=07 11 64 00 54; ville=Marrakech
+test_ood-00097,FN_manque,MEDICAL,trouble bipolaire,Résultat d'analyse pour Imane Laurent : trouble bipolaire confirmé. Prochain contrôle à Meknès le 13/02/2024.
+test_ood-00097,FP_en_trop,MEDICAL,trouble bipolaire confirmé,Résultat d'analyse pour Imane Laurent : trouble bipolaire confirmé. Prochain contrôle à Meknès le 13/02/2024.
+test_ood-00098,FN_manque,CIN,QF04710,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FN_manque,CARTE_BANCAIRE,4745-7948-5198-2298,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FN_manque,PASSEPORT,CY9084250,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FP_en_trop,CIN,Q,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FP_en_trop,IBAN,9084250,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FP_en_trop,CIN,CY,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FP_en_trop,IBAN,710,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FP_en_trop,PASSEPORT,F04,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00098,FP_en_trop,IBAN,4745-7948-5198-2298,"ID: QF04710
+PASS: CY9084250
+IBAN: MA48186525000290499575575266
+CARTE: 4745-7948-5198-2298"
+test_ood-00100,FN_manque,MEDICAL,Amoxicilline 500 mg,Résultat d'analyse pour Hicham Saidi : Amoxicilline 500 mg confirmé. Prochain contrôle à Lyon le 2026-04-21.
+test_ood-00100,FP_en_trop,MEDICAL,Amoxicilline 500 mg confirmé,Résultat d'analyse pour Hicham Saidi : Amoxicilline 500 mg confirmé. Prochain contrôle à Lyon le 2026-04-21.
+test_ood-00101,FN_manque,MEDICAL,migraine chronique,Résultat d'analyse pour Meryem Naciri : migraine chronique confirmé. Prochain contrôle à Lyon le 18 août 2024.
+test_ood-00101,FP_en_trop,MEDICAL,migraine chronique confirmé,Résultat d'analyse pour Meryem Naciri : migraine chronique confirmé. Prochain contrôle à Lyon le 18 août 2024.
+test_ood-00103,FN_manque,TELEPHONE,07 90 42 26 54,nom=Soukaina Laurent; mail=asmae_laurent18@uca.ac.ma; tel=07 90 42 26 54; ville=Tétouan
+test_ood-00103,FP_en_trop,TELEPHONE,tel,nom=Soukaina Laurent; mail=asmae_laurent18@uca.ac.ma; tel=07 90 42 26 54; ville=Tétouan
+test_ood-00103,FP_en_trop,EMAIL,=,nom=Soukaina Laurent; mail=asmae_laurent18@uca.ac.ma; tel=07 90 42 26 54; ville=Tétouan
+test_ood-00103,FP_en_trop,TELEPHONE,=07 90 42 26 54,nom=Soukaina Laurent; mail=asmae_laurent18@uca.ac.ma; tel=07 90 42 26 54; ville=Tétouan
+test_ood-00104,FN_manque,CNSS,983608188,"Patient => Khadija Saidi | Né le 2 juin 1981 | Adresse => 37 rue des Orangers, Californie, 80086 Agadir | Dossier 983608188"
+test_ood-00104,FP_en_trop,CARTE_BANCAIRE,98,"Patient => Khadija Saidi | Né le 2 juin 1981 | Adresse => 37 rue des Orangers, Californie, 80086 Agadir | Dossier 983608188"
+test_ood-00104,FP_en_trop,CNSS,3608188,"Patient => Khadija Saidi | Né le 2 juin 1981 | Adresse => 37 rue des Orangers, Californie, 80086 Agadir | Dossier 983608188"
+test_ood-00105,FN_manque,MEDICAL,migraine chronique,Résultat d'analyse pour Antoine Saidi : migraine chronique confirmé. Prochain contrôle à Fès le 19/01/2026.
+test_ood-00105,FP_en_trop,MEDICAL,migraine chronique confirmé,Résultat d'analyse pour Antoine Saidi : migraine chronique confirmé. Prochain contrôle à Fès le 19/01/2026.
+test_ood-00106,FP_en_trop,IBAN,971,"Merci de rembourser 12971 € sur MA41 8776 1797 6175 7758 2022 2475. Cordialement, Saad Tounsi"
+test_ood-00107,FN_manque,TELEPHONE,+212512243549,nom=Meryem Saidi; mail=ahmed_saidi@protonmail.com; tel=+212512243549; ville=Kénitra
+test_ood-00107,FP_en_trop,TELEPHONE,=+212512243549,nom=Meryem Saidi; mail=ahmed_saidi@protonmail.com; tel=+212512243549; ville=Kénitra
+test_ood-00107,FP_en_trop,EMAIL,=,nom=Meryem Saidi; mail=ahmed_saidi@protonmail.com; tel=+212512243549; ville=Kénitra
+test_ood-00109,FN_manque,CNSS,095315445,"Patient => Sophie Saidi | Né le 24/06/1965 | Adresse => 210 rue Ibn Battouta, Agdal, 60094 Oujda | Dossier 095315445"
+test_ood-00109,FP_en_trop,TELEPHONE,095315445,"Patient => Sophie Saidi | Né le 24/06/1965 | Adresse => 210 rue Ibn Battouta, Agdal, 60094 Oujda | Dossier 095315445"
+test_ood-00111,FP_en_trop,IBAN,1821,"Merci de rembourser 21821 € sur MA39 3051 9848 3708 2219 7881 0126. Cordialement, SAIDI Walid"
+test_ood-00112,FN_manque,TELEPHONE,05 16 47 55 86,nom=TOUNSI Amine; mail=leilanaciri@entreprise.ma; tel=05 16 47 55 86; ville=Meknès
+test_ood-00112,FP_en_trop,TELEPHONE,=05 16 47 55 86,nom=TOUNSI Amine; mail=leilanaciri@entreprise.ma; tel=05 16 47 55 86; ville=Meknès
+test_ood-00112,FP_en_trop,EMAIL,=,nom=TOUNSI Amine; mail=leilanaciri@entreprise.ma; tel=05 16 47 55 86; ville=Meknès
+test_ood-00112,FP_en_trop,ADRESSE,Mek,nom=TOUNSI Amine; mail=leilanaciri@entreprise.ma; tel=05 16 47 55 86; ville=Meknès
+test_ood-00113,FN_manque,MEDICAL,anémie ferriprive,Résultat d'analyse pour Sophie Naciri : anémie ferriprive confirmé. Prochain contrôle à Fès le 23/05/2024.
+test_ood-00113,FP_en_trop,MEDICAL,anémie ferriprive confirmé,Résultat d'analyse pour Sophie Naciri : anémie ferriprive confirmé. Prochain contrôle à Fès le 23/05/2024.
+test_ood-00114,FN_manque,PASSEPORT,RS4883222,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00114,FN_manque,CARTE_BANCAIRE,5261-3467-7541-3990,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00114,FN_manque,CIN,LA294698,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00114,FP_en_trop,CIN,LA,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00114,FP_en_trop,IBAN,RS4883222,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00114,FP_en_trop,IBAN,5261-3467-7541-3990,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00114,FP_en_trop,IBAN,294698,"ID: LA294698
+PASS: RS4883222
+IBAN: MA02347941584606410457886390
+CARTE: 5261-3467-7541-3990"
+test_ood-00117,FN_manque,PASSEPORT,KM9450442,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FN_manque,CARTE_BANCAIRE,4034323479691980,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FN_manque,CIN,RO001167,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FP_en_trop,CIN,RO,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FP_en_trop,IBAN,M9450442,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FP_en_trop,IBAN,4034323479691980,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FP_en_trop,IBAN,001167,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00117,FP_en_trop,CIN,K,"ID: RO001167
+PASS: KM9450442
+IBAN: MA87 3573 6980 8907 4744 8279 5310
+CARTE: 4034323479691980"
+test_ood-00118,FN_manque,MEDICAL,VIH,Résultat d'analyse pour Youssef Laurent : VIH confirmé. Prochain contrôle à Meknès le 20/02/2024.
+test_ood-00118,FP_en_trop,MEDICAL,VIH confirmé,Résultat d'analyse pour Youssef Laurent : VIH confirmé. Prochain contrôle à Meknès le 20/02/2024.
+test_ood-00120,FN_manque,TELEPHONE,0612938836,"slt c moi SAIDI Lucas, mon num c 0612938836 stp rappelle moi"
+test_ood-00120,FP_en_trop,TELEPHONE,0612938836 st,"slt c moi SAIDI Lucas, mon num c 0612938836 stp rappelle moi"
+test_ood-00121,FN_manque,TELEPHONE,+212645920821,"slt c moi Salma Tounsi, mon num c +212645920821 stp rappelle moi"
+test_ood-00121,FP_en_trop,TELEPHONE,+212645920821 st,"slt c moi Salma Tounsi, mon num c +212645920821 stp rappelle moi"
+test_ood-00122,FN_manque,CARTE_BANCAIRE,4858 0829 4020 8245,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00122,FN_manque,PASSEPORT,MA0582960,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00122,FN_manque,CIN,GZ997468,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00122,FP_en_trop,IBAN,997468,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00122,FP_en_trop,CIN,GZ,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00122,FP_en_trop,IBAN,4858 0829 4020 8245,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00122,FP_en_trop,IBAN,MA0582960,"ID: GZ997468
+PASS: MA0582960
+IBAN: MA47 1957 8755 4188 9833 4349 5123
+CARTE: 4858 0829 4020 8245"
+test_ood-00123,FN_manque,CNSS,327062924,"Patient => Driss Tounsi | Né le 20/12/1979 | Adresse => 213 boulevard Mohammed V, Océan, 40039 Marrakech | Dossier 327062924"
+test_ood-00123,FP_en_trop,CARTE_BANCAIRE,062924,"Patient => Driss Tounsi | Né le 20/12/1979 | Adresse => 213 boulevard Mohammed V, Océan, 40039 Marrakech | Dossier 327062924"
+test_ood-00123,FP_en_trop,CARTE_BANCAIRE,3,"Patient => Driss Tounsi | Né le 20/12/1979 | Adresse => 213 boulevard Mohammed V, Océan, 40039 Marrakech | Dossier 327062924"
+test_ood-00123,FP_en_trop,CNSS,27,"Patient => Driss Tounsi | Né le 20/12/1979 | Adresse => 213 boulevard Mohammed V, Océan, 40039 Marrakech | Dossier 327062924"
+test_ood-00126,FN_manque,TELEPHONE,07 70 42 48 55,"slt c moi Meryem Saidi, mon num c 07 70 42 48 55 stp rappelle moi"
+test_ood-00126,FP_en_trop,TELEPHONE,07 70 42 48 55 st,"slt c moi Meryem Saidi, mon num c 07 70 42 48 55 stp rappelle moi"
+test_ood-00127,FN_manque,CNSS,320908542,"Patient => Amine Laurent | Né le 06/12/1946 | Adresse => 136 boulevard Mohammed V, Agdal, 50034 Meknès | Dossier 320908542"
+test_ood-00127,FP_en_trop,CARTE_BANCAIRE,320,"Patient => Amine Laurent | Né le 06/12/1946 | Adresse => 136 boulevard Mohammed V, Agdal, 50034 Meknès | Dossier 320908542"
+test_ood-00127,FP_en_trop,CNSS,908542,"Patient => Amine Laurent | Né le 06/12/1946 | Adresse => 136 boulevard Mohammed V, Agdal, 50034 Meknès | Dossier 320908542"
+test_ood-00128,FN_manque,TELEPHONE,+212 5 91 69 47 43,nom=NACIRI Hugo; mail=kenza_saidi90@entreprise.ma; tel=+212 5 91 69 47 43; ville=Kénitra
+test_ood-00128,FP_en_trop,EMAIL,=,nom=NACIRI Hugo; mail=kenza_saidi90@entreprise.ma; tel=+212 5 91 69 47 43; ville=Kénitra
+test_ood-00128,FP_en_trop,TELEPHONE,=+212 5 91 69 47 43,nom=NACIRI Hugo; mail=kenza_saidi90@entreprise.ma; tel=+212 5 91 69 47 43; ville=Kénitra
+test_ood-00129,FN_manque,CNSS,621117179,"Patient => Asmae Tounsi | Né le 03/09/1996 | Adresse => 55 rue de la Liberté, Guéliz, 20033 Casablanca | Dossier 621117179"
+test_ood-00129,FP_en_trop,CNSS,1117179,"Patient => Asmae Tounsi | Né le 03/09/1996 | Adresse => 55 rue de la Liberté, Guéliz, 20033 Casablanca | Dossier 621117179"
+test_ood-00129,FP_en_trop,PASSEPORT,62,"Patient => Asmae Tounsi | Né le 03/09/1996 | Adresse => 55 rue de la Liberté, Guéliz, 20033 Casablanca | Dossier 621117179"
+test_ood-00130,FN_manque,TELEPHONE,07.38.76.12.96,nom=LAURENT Ilyas; mail=julie.saidi15@yahoo.fr; tel=07.38.76.12.96; ville=Tétouan
+test_ood-00130,FP_en_trop,EMAIL,=,nom=LAURENT Ilyas; mail=julie.saidi15@yahoo.fr; tel=07.38.76.12.96; ville=Tétouan
+test_ood-00130,FP_en_trop,TELEPHONE,=07.38.76.12.96,nom=LAURENT Ilyas; mail=julie.saidi15@yahoo.fr; tel=07.38.76.12.96; ville=Tétouan
+test_ood-00131,FN_manque,CNSS,893081282,"Patient => Salma Tounsi | Né le 27/02/1977 | Adresse => 50 rue Ibn Battouta, Bourgogne, 60080 Oujda | Dossier 893081282"
+test_ood-00131,FP_en_trop,TELEPHONE,30,"Patient => Salma Tounsi | Né le 27/02/1977 | Adresse => 50 rue Ibn Battouta, Bourgogne, 60080 Oujda | Dossier 893081282"
+test_ood-00131,FP_en_trop,CNSS,81282,"Patient => Salma Tounsi | Né le 27/02/1977 | Adresse => 50 rue Ibn Battouta, Bourgogne, 60080 Oujda | Dossier 893081282"
+test_ood-00131,FP_en_trop,CARTE_BANCAIRE,89,"Patient => Salma Tounsi | Né le 27/02/1977 | Adresse => 50 rue Ibn Battouta, Bourgogne, 60080 Oujda | Dossier 893081282"
+test_ood-00133,FP_en_trop,EMAIL,=,nom=Walid Tounsi; mail=driss_laurent@protonmail.com; tel=+212 5 84 56 91 60; ville=Marrakech
+test_ood-00133,FP_en_trop,TELEPHONE,=,nom=Walid Tounsi; mail=driss_laurent@protonmail.com; tel=+212 5 84 56 91 60; ville=Marrakech
+test_ood-00134,FN_manque,CNSS,749672384,"Patient => NACIRI Yassine | Né le 03/02/1992 | Adresse => 231 avenue des FAR, Souissi, 90017 Tanger | Dossier 749672384"
+test_ood-00134,FP_en_trop,CARTE_BANCAIRE,749672384,"Patient => NACIRI Yassine | Né le 03/02/1992 | Adresse => 231 avenue des FAR, Souissi, 90017 Tanger | Dossier 749672384"
+test_ood-00138,FN_manque,MEDICAL,migraine chronique,Résultat d'analyse pour Imane Laurent : migraine chronique confirmé. Prochain contrôle à Meknès le 04/06/2025.
+test_ood-00138,FP_en_trop,MEDICAL,migraine chronique confirmé,Résultat d'analyse pour Imane Laurent : migraine chronique confirmé. Prochain contrôle à Meknès le 04/06/2025.
+test_ood-00139,FN_manque,CARTE_BANCAIRE,5687 3523 7409 8238,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00139,FN_manque,PASSEPORT,CN1226927,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00139,FN_manque,CIN,Z31346,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00139,FP_en_trop,IBAN,1346,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00139,FP_en_trop,CIN,Z3,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00139,FP_en_trop,IBAN,CN1226927,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00139,FP_en_trop,IBAN,5687 3523 7409 8238,"ID: Z31346
+PASS: CN1226927
+IBAN: FR03 3621 9548 9380 0452 6118 141
+CARTE: 5687 3523 7409 8238"
+test_ood-00141,FN_manque,MEDICAL,arthrose,Résultat d'analyse pour Ghita Naciri : arthrose confirmé. Prochain contrôle à Agadir le 24/10/2023.
+test_ood-00141,FP_en_trop,MEDICAL,arthrose confirmé,Résultat d'analyse pour Ghita Naciri : arthrose confirmé. Prochain contrôle à Agadir le 24/10/2023.
+test_ood-00142,FN_manque,EMAIL,ahmed.tounsi54@uca.ac.ma,nom=TOUNSI Karim; mail=ahmed.tounsi54@uca.ac.ma; tel=+212 5 23 19 71 81; ville=Paris
+test_ood-00142,FP_en_trop,TELEPHONE,=,nom=TOUNSI Karim; mail=ahmed.tounsi54@uca.ac.ma; tel=+212 5 23 19 71 81; ville=Paris
+test_ood-00142,FP_en_trop,EMAIL,=ahmed.tounsi54@uca.ac.ma,nom=TOUNSI Karim; mail=ahmed.tounsi54@uca.ac.ma; tel=+212 5 23 19 71 81; ville=Paris
+test_ood-00145,FN_manque,TELEPHONE,+212 7 06 57 88 66,nom=Yassine Saidi; mail=houda.laurent75@hotmail.fr; tel=+212 7 06 57 88 66; ville=Marrakech
+test_ood-00145,FP_en_trop,TELEPHONE,=+212 7 06 57 88 66,nom=Yassine Saidi; mail=houda.laurent75@hotmail.fr; tel=+212 7 06 57 88 66; ville=Marrakech
+test_ood-00145,FP_en_trop,EMAIL,=,nom=Yassine Saidi; mail=houda.laurent75@hotmail.fr; tel=+212 7 06 57 88 66; ville=Marrakech
+test_ood-00148,FN_manque,MEDICAL,cancer du sein,Résultat d'analyse pour Samira Saidi : cancer du sein confirmé. Prochain contrôle à Paris le 2026-05-21.
+test_ood-00148,FP_en_trop,MEDICAL,cancer du sein confirmé,Résultat d'analyse pour Samira Saidi : cancer du sein confirmé. Prochain contrôle à Paris le 2026-05-21.
+test_ood-00149,FN_manque,CARTE_BANCAIRE,5128 9072 4319 9470,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00149,FN_manque,PASSEPORT,DI3657221,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00149,FN_manque,CIN,OS409014,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00149,FP_en_trop,CIN,OS,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00149,FP_en_trop,IBAN,DI3657221,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00149,FP_en_trop,IBAN,5128 9072 4319 9470,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00149,FP_en_trop,IBAN,409014,"ID: OS409014
+PASS: DI3657221
+IBAN: MA20 4227 7731 8955 2317 3679 8524
+CARTE: 5128 9072 4319 9470"
+test_ood-00151,FN_manque,TELEPHONE,06 34 93 07 90,nom=SAIDI Rim; mail=hugo.laurent@yahoo.fr; tel=06 34 93 07 90; ville=Agadir
+test_ood-00151,FP_en_trop,TELEPHONE,tel,nom=SAIDI Rim; mail=hugo.laurent@yahoo.fr; tel=06 34 93 07 90; ville=Agadir
+test_ood-00151,FP_en_trop,TELEPHONE,=06 34 93 07 90,nom=SAIDI Rim; mail=hugo.laurent@yahoo.fr; tel=06 34 93 07 90; ville=Agadir
+test_ood-00151,FP_en_trop,EMAIL,=,nom=SAIDI Rim; mail=hugo.laurent@yahoo.fr; tel=06 34 93 07 90; ville=Agadir
+test_ood-00153,FN_manque,CNSS,422167153,"Patient => A. Saidi | Né le 17 avril 1954 | Adresse => 224 rue de la Liberté, Les Orangers, 14025 Kénitra | Dossier 422167153"
+test_ood-00153,FP_en_trop,CARTE_BANCAIRE,42,"Patient => A. Saidi | Né le 17 avril 1954 | Adresse => 224 rue de la Liberté, Les Orangers, 14025 Kénitra | Dossier 422167153"
+test_ood-00153,FP_en_trop,TELEPHONE,21,"Patient => A. Saidi | Né le 17 avril 1954 | Adresse => 224 rue de la Liberté, Les Orangers, 14025 Kénitra | Dossier 422167153"
+test_ood-00153,FP_en_trop,CARTE_BANCAIRE,67153,"Patient => A. Saidi | Né le 17 avril 1954 | Adresse => 224 rue de la Liberté, Les Orangers, 14025 Kénitra | Dossier 422167153"
+test_ood-00156,FN_manque,CNSS,518326208,"Patient => Samira Laurent | Né le 23/08/1974 | Adresse => 9 boulevard Mohammed V, Bourgogne, 14032 Kénitra | Dossier 518326208"
+test_ood-00156,FP_en_trop,TELEPHONE,518326208,"Patient => Samira Laurent | Né le 23/08/1974 | Adresse => 9 boulevard Mohammed V, Bourgogne, 14032 Kénitra | Dossier 518326208"
+test_ood-00159,FN_manque,MEDICAL,hépatite B,Résultat d'analyse pour Amine Tounsi : hépatite B confirmé. Prochain contrôle à Lyon le 15/01/2025.
+test_ood-00159,FP_en_trop,MEDICAL,hépatite B confirmé,Résultat d'analyse pour Amine Tounsi : hépatite B confirmé. Prochain contrôle à Lyon le 15/01/2025.
+test_ood-00160,FN_manque,CNSS,031407485,"Patient => NACIRI Hajar | Né le 1991-03-20 | Adresse => 91 avenue Allal Ben Abdellah, Californie, 93054 Tétouan | Dossier 031407485"
+test_ood-00160,FP_en_trop,TELEPHONE,031407485,"Patient => NACIRI Hajar | Né le 1991-03-20 | Adresse => 91 avenue Allal Ben Abdellah, Californie, 93054 Tétouan | Dossier 031407485"
+test_ood-00161,FN_manque,TELEPHONE,05 63 45 69 92,nom=Rachid Naciri; mail=aicha.laurent@entreprise.ma; tel=05 63 45 69 92; ville=Tétouan
+test_ood-00161,FP_en_trop,TELEPHONE,=05 63 45 69 92,nom=Rachid Naciri; mail=aicha.laurent@entreprise.ma; tel=05 63 45 69 92; ville=Tétouan
+test_ood-00161,FP_en_trop,EMAIL,=,nom=Rachid Naciri; mail=aicha.laurent@entreprise.ma; tel=05 63 45 69 92; ville=Tétouan
+test_ood-00165,FN_manque,TELEPHONE,0794072278,"slt c moi Leila Tounsi, mon num c 0794072278 stp rappelle moi"
+test_ood-00165,FP_en_trop,TELEPHONE,0794072278 st,"slt c moi Leila Tounsi, mon num c 0794072278 stp rappelle moi"
+test_ood-00167,FN_manque,MEDICAL,Ventoline,Résultat d'analyse pour TOUNSI Emma : Ventoline confirmé. Prochain contrôle à Lyon le 2025-04-14.
+test_ood-00167,FP_en_trop,MEDICAL,Ventoline confirmé,Résultat d'analyse pour TOUNSI Emma : Ventoline confirmé. Prochain contrôle à Lyon le 2025-04-14.
+test_ood-00169,FN_manque,PASSEPORT,RX8809962,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FN_manque,CARTE_BANCAIRE,5335 6995 6022 3483,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FN_manque,CIN,CE31594,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FP_en_trop,CIN,CE,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FP_en_trop,IBAN,X8809962,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FP_en_trop,IBAN,5335 6995 6022 3483,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FP_en_trop,IBAN,31594,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00169,FP_en_trop,CIN,R,"ID: CE31594
+PASS: RX8809962
+IBAN: MA95222984321382661607249649
+CARTE: 5335 6995 6022 3483"
+test_ood-00172,FN_manque,CNSS,734095528,"Patient => Kenza Saidi | Né le 20/02/1964 | Adresse => 73 avenue Hassan II, Guéliz, 14008 Kénitra | Dossier 734095528"
+test_ood-00172,FP_en_trop,CARTE_BANCAIRE,734095528,"Patient => Kenza Saidi | Né le 20/02/1964 | Adresse => 73 avenue Hassan II, Guéliz, 14008 Kénitra | Dossier 734095528"
+test_ood-00177,FN_manque,CNSS,246459372,"Patient => Rim Saidi | Né le 14 août 1979 | Adresse => 64 boulevard Zerktouni, Souissi, 14003 Kénitra | Dossier 246459372"
+test_ood-00177,FP_en_trop,CNSS,37,"Patient => Rim Saidi | Né le 14 août 1979 | Adresse => 64 boulevard Zerktouni, Souissi, 14003 Kénitra | Dossier 246459372"
+test_ood-00177,FP_en_trop,CARTE_BANCAIRE,2,"Patient => Rim Saidi | Né le 14 août 1979 | Adresse => 64 boulevard Zerktouni, Souissi, 14003 Kénitra | Dossier 246459372"
+test_ood-00177,FP_en_trop,CARTE_BANCAIRE,246459,"Patient => Rim Saidi | Né le 14 août 1979 | Adresse => 64 boulevard Zerktouni, Souissi, 14003 Kénitra | Dossier 246459372"
+test_ood-00179,FN_manque,PASSEPORT,MX3593813,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FN_manque,CIN,XG238700,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FN_manque,CARTE_BANCAIRE,4236 2663 8383 1521,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FP_en_trop,IBAN,4236 2663 8383 1521,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FP_en_trop,CIN,XG,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FP_en_trop,CIN,M,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FP_en_trop,PASSEPORT,X,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FP_en_trop,IBAN,3593813,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00179,FP_en_trop,IBAN,238700,"ID: XG238700
+PASS: MX3593813
+IBAN: MA54127176188325248820614223
+CARTE: 4236 2663 8383 1521"
+test_ood-00181,FN_manque,TELEPHONE,0587906542,"slt c moi Soukaina Naciri, mon num c 0587906542 stp rappelle moi"
+test_ood-00181,FP_en_trop,TELEPHONE,0587906542 st,"slt c moi Soukaina Naciri, mon num c 0587906542 stp rappelle moi"
+test_ood-00183,FN_manque,EMAIL,anastounsi@hotmail.fr,nom=LAURENT Nawal; mail=anastounsi@hotmail.fr; tel=+212 5 23 07 17 58; ville=Tétouan
+test_ood-00183,FN_manque,TELEPHONE,+212 5 23 07 17 58,nom=LAURENT Nawal; mail=anastounsi@hotmail.fr; tel=+212 5 23 07 17 58; ville=Tétouan
+test_ood-00183,FP_en_trop,TELEPHONE,=+212 5 23 07 17 58,nom=LAURENT Nawal; mail=anastounsi@hotmail.fr; tel=+212 5 23 07 17 58; ville=Tétouan
+test_ood-00183,FP_en_trop,EMAIL,=anastounsi@hotmail.fr,nom=LAURENT Nawal; mail=anastounsi@hotmail.fr; tel=+212 5 23 07 17 58; ville=Tétouan
+test_ood-00191,FN_manque,CNSS,017611057,"Patient => Driss Tounsi | Né le 24 juillet 1989 | Adresse => 41 boulevard d'Anfa, Agdal, 50089 Meknès | Dossier 017611057"
+test_ood-00191,FP_en_trop,TELEPHONE,017611057,"Patient => Driss Tounsi | Né le 24 juillet 1989 | Adresse => 41 boulevard d'Anfa, Agdal, 50089 Meknès | Dossier 017611057"
+test_ood-00195,FN_manque,TELEPHONE,0516448174,"slt c moi Hicham Laurent, mon num c 0516448174 stp rappelle moi"
+test_ood-00195,FP_en_trop,TELEPHONE,0516448174 st,"slt c moi Hicham Laurent, mon num c 0516448174 stp rappelle moi"
+test_ood-00196,FN_manque,MEDICAL,arthrose,Résultat d'analyse pour Youssef Saidi : arthrose confirmé. Prochain contrôle à Paris le 2026-07-17.
+test_ood-00196,FP_en_trop,MEDICAL,arthrose confirmé,Résultat d'analyse pour Youssef Saidi : arthrose confirmé. Prochain contrôle à Paris le 2026-07-17.
+test_ood-00200,FN_manque,CARTE_BANCAIRE,4604 4552 4672 0617,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FN_manque,PASSEPORT,IR2389061,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FN_manque,CIN,B021171,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FP_en_trop,CIN,B,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FP_en_trop,IBAN,4604 4552 4672 0617,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FP_en_trop,IBAN,2389061,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FP_en_trop,IBAN,021171,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00200,FP_en_trop,CIN,IR,"ID: B021171
+PASS: IR2389061
+IBAN: MA13 9867 0480 7767 8167 8650 1040
+CARTE: 4604 4552 4672 0617"
+test_ood-00202,FN_manque,TELEPHONE,0593529101,nom=Julie Naciri; mail=soukainatounsi53@gmail.com; tel=0593529101; ville=Tanger
+test_ood-00202,FP_en_trop,TELEPHONE,=0593529101,nom=Julie Naciri; mail=soukainatounsi53@gmail.com; tel=0593529101; ville=Tanger
+test_ood-00202,FP_en_trop,EMAIL,=,nom=Julie Naciri; mail=soukainatounsi53@gmail.com; tel=0593529101; ville=Tanger
+test_ood-00203,FN_manque,CNSS,801678509,"Patient => Nadia Saidi | Né le 1989-12-13 | Adresse => 200 rue Moulay Youssef, Guéliz, 75056 Paris | Dossier 801678509"
+test_ood-00203,FP_en_trop,CARTE_BANCAIRE,801678509,"Patient => Nadia Saidi | Né le 1989-12-13 | Adresse => 200 rue Moulay Youssef, Guéliz, 75056 Paris | Dossier 801678509"
+test_ood-00204,FN_manque,CARTE_BANCAIRE,4217 7792 9332 4166,"ID: M02010
+PASS: MA4458846
+IBAN: MA53 7213 9392 6364 9011 5102 3458
+CARTE: 4217 7792 9332 4166"
+test_ood-00204,FN_manque,PASSEPORT,MA4458846,"ID: M02010
+PASS: MA4458846
+IBAN: MA53 7213 9392 6364 9011 5102 3458
+CARTE: 4217 7792 9332 4166"
+test_ood-00204,FP_en_trop,IBAN,4458846,"ID: M02010
+PASS: MA4458846
+IBAN: MA53 7213 9392 6364 9011 5102 3458
+CARTE: 4217 7792 9332 4166"
+test_ood-00204,FP_en_trop,CIN,MA,"ID: M02010
+PASS: MA4458846
+IBAN: MA53 7213 9392 6364 9011 5102 3458
+CARTE: 4217 7792 9332 4166"
+test_ood-00204,FP_en_trop,IBAN,4217 7792 9332 4166,"ID: M02010
+PASS: MA4458846
+IBAN: MA53 7213 9392 6364 9011 5102 3458
+CARTE: 4217 7792 9332 4166"
+test_ood-00206,FN_manque,TELEPHONE,0525359746,"slt c moi Adil Tounsi, mon num c 0525359746 stp rappelle moi"
+test_ood-00206,FP_en_trop,TELEPHONE,0525359746 st,"slt c moi Adil Tounsi, mon num c 0525359746 stp rappelle moi"
+test_ood-00209,FN_manque,CARTE_BANCAIRE,4472 8575 4189 6563,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FN_manque,PASSEPORT,XN3556746,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FN_manque,CIN,T010769,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FP_en_trop,CIN,T,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FP_en_trop,IBAN,N3556746,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FP_en_trop,IBAN,4472 8575 4189 6563,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FP_en_trop,IBAN,010769,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00209,FP_en_trop,CIN,X,"ID: T010769
+PASS: XN3556746
+IBAN: FR0742258740687366100060187
+CARTE: 4472 8575 4189 6563"
+test_ood-00212,FN_manque,MEDICAL,dépression sévère,Résultat d'analyse pour Hajar Saidi : dépression sévère confirmé. Prochain contrôle à Paris le 18/11/2024.
+test_ood-00212,FP_en_trop,MEDICAL,dépression sévère confirmé,Résultat d'analyse pour Hajar Saidi : dépression sévère confirmé. Prochain contrôle à Paris le 18/11/2024.
+test_ood-00213,FN_manque,CARTE_BANCAIRE,4508 8573 2179 7666,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FN_manque,CIN,VY91307,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FN_manque,PASSEPORT,HF2296847,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FP_en_trop,CIN,VY91,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FP_en_trop,CIN,HF,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FP_en_trop,IBAN,307,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FP_en_trop,IBAN,2296847,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00213,FP_en_trop,IBAN,4508 8573 2179 7666,"ID: VY91307
+PASS: HF2296847
+IBAN: MA02 9281 1112 5478 3838 1987 1474
+CARTE: 4508 8573 2179 7666"
+test_ood-00214,FN_manque,MEDICAL,grossesse à risque,Résultat d'analyse pour Fatima Tounsi : grossesse à risque confirmé. Prochain contrôle à Fès le 27/07/2026.
+test_ood-00214,FP_en_trop,MEDICAL,grossesse à risque confirmé,Résultat d'analyse pour Fatima Tounsi : grossesse à risque confirmé. Prochain contrôle à Fès le 27/07/2026.
+test_ood-00215,FN_manque,MEDICAL,Metformine 850 mg,Résultat d'analyse pour Léa Saidi : Metformine 850 mg confirmé. Prochain contrôle à Oujda le 10 octobre 2025.
+test_ood-00215,FP_en_trop,MEDICAL,Metformine 850 mg confirmé,Résultat d'analyse pour Léa Saidi : Metformine 850 mg confirmé. Prochain contrôle à Oujda le 10 octobre 2025.
+test_ood-00219,FN_manque,MEDICAL,Oméprazole 20 mg,Résultat d'analyse pour TOUNSI Lucas : Oméprazole 20 mg confirmé. Prochain contrôle à Fès le 25/11/2026.
+test_ood-00219,FP_en_trop,MEDICAL,Oméprazole 20 mg confirmé,Résultat d'analyse pour TOUNSI Lucas : Oméprazole 20 mg confirmé. Prochain contrôle à Fès le 25/11/2026.
+test_ood-00220,FN_manque,PASSEPORT,UP1491063,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FN_manque,CARTE_BANCAIRE,4457-5825-5346-3974,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FN_manque,CIN,N823744,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FP_en_trop,CIN,N,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FP_en_trop,IBAN,UP1491063,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FP_en_trop,IBAN,4457-5825-5346-3974,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FP_en_trop,IBAN,823744,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00220,FP_en_trop,CIN,,"ID: N823744
+PASS: UP1491063
+IBAN: FR3178146097395704516036234
+CARTE: 4457-5825-5346-3974"
+test_ood-00224,FN_manque,MEDICAL,Doliprane 1000 mg,Résultat d'analyse pour Hajar Tounsi : Doliprane 1000 mg confirmé. Prochain contrôle à Fès le 15/06/2025.
+test_ood-00224,FP_en_trop,MEDICAL,Doliprane 1000 mg confirmé,Résultat d'analyse pour Hajar Tounsi : Doliprane 1000 mg confirmé. Prochain contrôle à Fès le 15/06/2025.
+test_ood-00225,FN_manque,CARTE_BANCAIRE,5832 5168 9134 9324,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FN_manque,PASSEPORT,MN1571650,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FN_manque,CIN,MX01565,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FP_en_trop,IBAN,1571650,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FP_en_trop,CIN,MX0,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FP_en_trop,CIN,MN,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FP_en_trop,IBAN,1565,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00225,FP_en_trop,IBAN,5832 5168 9134 9324,"ID: MX01565
+PASS: MN1571650
+IBAN: MA27 2531 8674 1395 0784 9117 8366
+CARTE: 5832 5168 9134 9324"
+test_ood-00226,FN_manque,TELEPHONE,05.21.08.60.87,nom=Salma Tounsi; mail=camille.laurent@menara.ma; tel=05.21.08.60.87; ville=Marrakech
+test_ood-00226,FP_en_trop,EMAIL,=,nom=Salma Tounsi; mail=camille.laurent@menara.ma; tel=05.21.08.60.87; ville=Marrakech
+test_ood-00226,FP_en_trop,TELEPHONE,=05.21.08.60.87,nom=Salma Tounsi; mail=camille.laurent@menara.ma; tel=05.21.08.60.87; ville=Marrakech
+test_ood-00236,FN_manque,CNSS,912065166,"Patient => Zineb Naciri | Né le 2007-12-27 | Adresse => 126 rue des Orangers, Agdal, 50013 Meknès | Dossier 912065166"
+test_ood-00236,FP_en_trop,CARTE_BANCAIRE,9,"Patient => Zineb Naciri | Né le 2007-12-27 | Adresse => 126 rue des Orangers, Agdal, 50013 Meknès | Dossier 912065166"
+test_ood-00236,FP_en_trop,CNSS,12065166,"Patient => Zineb Naciri | Né le 2007-12-27 | Adresse => 126 rue des Orangers, Agdal, 50013 Meknès | Dossier 912065166"
+test_ood-00237,FN_manque,MEDICAL,dépression sévère,Résultat d'analyse pour Leila Naciri : dépression sévère confirmé. Prochain contrôle à Agadir le 2 décembre 2026.
+test_ood-00237,FP_en_trop,MEDICAL,dépression sévère confirmé,Résultat d'analyse pour Leila Naciri : dépression sévère confirmé. Prochain contrôle à Agadir le 2 décembre 2026.
+test_ood-00239,FN_manque,PASSEPORT,VM6530282,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FN_manque,CARTE_BANCAIRE,5190 2824 8152 7961,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FN_manque,CIN,O32934,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FP_en_trop,CIN,O,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FP_en_trop,IBAN,VM6530282,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FP_en_trop,IBAN,5190 2824 8152 7961,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FP_en_trop,IBAN,32934,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00239,FP_en_trop,CIN,,"ID: O32934
+PASS: VM6530282
+IBAN: MA78 4214 0262 7029 5044 1734 4470
+CARTE: 5190 2824 8152 7961"
+test_ood-00240,FN_manque,PASSEPORT,WA7641527,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FN_manque,CARTE_BANCAIRE,5064 3557 9981 7226,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FN_manque,CIN,H960586,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FP_en_trop,CIN,H,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FP_en_trop,IBAN,WA7641527,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FP_en_trop,IBAN,5064 3557 9981 7226,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FP_en_trop,IBAN,960586,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00240,FP_en_trop,CIN,,"ID: H960586
+PASS: WA7641527
+IBAN: FR0427686017582862433469751
+CARTE: 5064 3557 9981 7226"
+test_ood-00244,FN_manque,TELEPHONE,+212 7 50 11 37 93,"slt c moi Mohamed Tounsi, mon num c +212 7 50 11 37 93 stp rappelle moi"
+test_ood-00244,FP_en_trop,TELEPHONE,+212 7 50 11 37 93 st,"slt c moi Mohamed Tounsi, mon num c +212 7 50 11 37 93 stp rappelle moi"
+test_ood-00245,FN_manque,MEDICAL,diabète de type 2,Résultat d'analyse pour Adil Laurent : diabète de type 2 confirmé. Prochain contrôle à Tétouan le 26 février 2024.
+test_ood-00245,FP_en_trop,MEDICAL,diabète de type 2 confirmé,Résultat d'analyse pour Adil Laurent : diabète de type 2 confirmé. Prochain contrôle à Tétouan le 26 février 2024.
+test_ood-00246,FN_manque,TELEPHONE,05.49.00.59.66,nom=Hind Laurent; mail=aicha.naciri87@protonmail.com; tel=05.49.00.59.66; ville=Fès
+test_ood-00246,FP_en_trop,EMAIL,=,nom=Hind Laurent; mail=aicha.naciri87@protonmail.com; tel=05.49.00.59.66; ville=Fès
+test_ood-00246,FP_en_trop,TELEPHONE,=05.49.00.59.66,nom=Hind Laurent; mail=aicha.naciri87@protonmail.com; tel=05.49.00.59.66; ville=Fès
+test_ood-00248,FN_manque,MEDICAL,dépression sévère,Résultat d'analyse pour Emma Naciri : dépression sévère confirmé. Prochain contrôle à Oujda le 2026-06-18.
+test_ood-00248,FP_en_trop,MEDICAL,dépression sévère confirmé,Résultat d'analyse pour Emma Naciri : dépression sévère confirmé. Prochain contrôle à Oujda le 2026-06-18.
+test_ood-00249,FN_manque,MEDICAL,Ventoline,Résultat d'analyse pour Thomas Laurent : Ventoline confirmé. Prochain contrôle à Tanger le 02/02/2025.
+test_ood-00249,FP_en_trop,MEDICAL,Ventoline confirmé,Résultat d'analyse pour Thomas Laurent : Ventoline confirmé. Prochain contrôle à Tanger le 02/02/2025.
+test_ood-00252,FN_manque,MEDICAL,anémie ferriprive,Résultat d'analyse pour Hicham Naciri : anémie ferriprive confirmé. Prochain contrôle à Rabat le 13/11/2025.
+test_ood-00252,FP_en_trop,MEDICAL,anémie ferriprive confirmé,Résultat d'analyse pour Hicham Naciri : anémie ferriprive confirmé. Prochain contrôle à Rabat le 13/11/2025.
+test_ood-00253,FN_manque,PASSEPORT,ZJ9104742,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FN_manque,CARTE_BANCAIRE,4867 5860 7549 4486,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FN_manque,CIN,BE120286,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FP_en_trop,CIN,BE,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FP_en_trop,IBAN,J9104742,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FP_en_trop,IBAN,4867 5860 7549 4486,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FP_en_trop,IBAN,120286,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00253,FP_en_trop,CIN,Z,"ID: BE120286
+PASS: ZJ9104742
+IBAN: MA99 8749 6628 1810 6325 7748 6274
+CARTE: 4867 5860 7549 4486"
+test_ood-00254,FN_manque,TELEPHONE,+212563672180,"slt c moi Kenza Tounsi, mon num c +212563672180 stp rappelle moi"
+test_ood-00254,FP_en_trop,TELEPHONE,+212563672180 st,"slt c moi Kenza Tounsi, mon num c +212563672180 stp rappelle moi"
+test_ood-00255,FN_manque,MEDICAL,Amoxicilline 500 mg,Résultat d'analyse pour A. Laurent : Amoxicilline 500 mg confirmé. Prochain contrôle à Tétouan le 2025-12-17.
+test_ood-00255,FP_en_trop,MEDICAL,Amoxicilline 500 mg confirmé,Résultat d'analyse pour A. Laurent : Amoxicilline 500 mg confirmé. Prochain contrôle à Tétouan le 2025-12-17.
+test_ood-00256,FN_manque,MEDICAL,Doliprane 1000 mg,Résultat d'analyse pour T. Naciri : Doliprane 1000 mg confirmé. Prochain contrôle à Agadir le 2026-02-19.
+test_ood-00256,FP_en_trop,MEDICAL,Doliprane 1000 mg confirmé,Résultat d'analyse pour T. Naciri : Doliprane 1000 mg confirmé. Prochain contrôle à Agadir le 2026-02-19.
+test_ood-00257,FN_manque,CARTE_BANCAIRE,5217 4768 5090 4509,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00257,FN_manque,PASSEPORT,JO5871244,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00257,FN_manque,CIN,F08926,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00257,FP_en_trop,CIN,F,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00257,FP_en_trop,IBAN,JO5871244,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00257,FP_en_trop,IBAN,5217 4768 5090 4509,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00257,FP_en_trop,IBAN,08926,"ID: F08926
+PASS: JO5871244
+IBAN: MA28356937643364110595903038
+CARTE: 5217 4768 5090 4509"
+test_ood-00262,FN_manque,CNSS,570236634,"Patient => SAIDI Yassine | Né le 06/08/1954 | Adresse => 7 avenue Allal Ben Abdellah, Souissi, 90046 Tanger | Dossier 570236634"
+test_ood-00262,FP_en_trop,TELEPHONE,570236634,"Patient => SAIDI Yassine | Né le 06/08/1954 | Adresse => 7 avenue Allal Ben Abdellah, Souissi, 90046 Tanger | Dossier 570236634"
+test_ood-00263,FN_manque,TELEPHONE,06 02 23 36 58,"slt c moi LAURENT Antoine, mon num c 06 02 23 36 58 stp rappelle moi"
+test_ood-00263,FP_en_trop,TELEPHONE,06 02 23 36 58 st,"slt c moi LAURENT Antoine, mon num c 06 02 23 36 58 stp rappelle moi"
+test_ood-00265,FN_manque,CNSS,706435985,"Patient => Ilyas Naciri | Né le 01/09/1959 | Adresse => 169 rue Moulay Youssef, Guéliz, 14018 Kénitra | Dossier 706435985"
+test_ood-00265,FP_en_trop,CARTE_BANCAIRE,706435985,"Patient => Ilyas Naciri | Né le 01/09/1959 | Adresse => 169 rue Moulay Youssef, Guéliz, 14018 Kénitra | Dossier 706435985"
+test_ood-00268,FP_en_trop,TELEPHONE,=,nom=SAIDI Omar; mail=karimtounsi@yahoo.fr; tel=+212645597716; ville=Tanger
+test_ood-00268,FP_en_trop,EMAIL,=,nom=SAIDI Omar; mail=karimtounsi@yahoo.fr; tel=+212645597716; ville=Tanger
+test_ood-00271,FN_manque,CNSS,400722817,"Patient => Saad Tounsi | Né le 1971-05-04 | Adresse => 1 boulevard Zerktouni, Guéliz, 69015 Lyon | Dossier 400722817"
+test_ood-00271,FP_en_trop,CARTE_BANCAIRE,400,"Patient => Saad Tounsi | Né le 1971-05-04 | Adresse => 1 boulevard Zerktouni, Guéliz, 69015 Lyon | Dossier 400722817"
+test_ood-00271,FP_en_trop,CNSS,722817,"Patient => Saad Tounsi | Né le 1971-05-04 | Adresse => 1 boulevard Zerktouni, Guéliz, 69015 Lyon | Dossier 400722817"
+test_ood-00272,FP_en_trop,IBAN,79,"Merci de rembourser 12879 € sur MA23 5494 8151 5630 7621 8904 3517. Cordialement, Thomas Saidi"
+test_ood-00275,FN_manque,MEDICAL,dépression sévère,Résultat d'analyse pour Nadia Tounsi : dépression sévère confirmé. Prochain contrôle à Paris le 3 novembre 2026.
+test_ood-00275,FP_en_trop,MEDICAL,dépression sévère confirmé,Résultat d'analyse pour Nadia Tounsi : dépression sévère confirmé. Prochain contrôle à Paris le 3 novembre 2026.
+test_ood-00277,FN_manque,MEDICAL,diabète de type 2,Résultat d'analyse pour Reda Naciri : diabète de type 2 confirmé. Prochain contrôle à Marrakech le 14 novembre 2023.
+test_ood-00277,FP_en_trop,MEDICAL,diabète de type 2 confirmé,Résultat d'analyse pour Reda Naciri : diabète de type 2 confirmé. Prochain contrôle à Marrakech le 14 novembre 2023.
+test_ood-00279,FN_manque,TELEPHONE,0712924629,"slt c moi LAURENT Samira, mon num c 0712924629 stp rappelle moi"
+test_ood-00279,FP_en_trop,TELEPHONE,0712924629 st,"slt c moi LAURENT Samira, mon num c 0712924629 stp rappelle moi"
+test_ood-00283,FP_en_trop,IBAN,12,"Merci de rembourser 7312 € sur MA69 2742 0988 7162 3842 2027 8431. Cordialement, Meryem Naciri"
+test_ood-00285,FN_manque,TELEPHONE,07.77.42.85.76,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00285,FN_manque,EMAIL,rimsaidi@gmail.com,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00285,FP_en_trop,EMAIL,=rimsaidi@gmail.com,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00285,FP_en_trop,NOM,abat,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00285,FP_en_trop,TELEPHONE,tel,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00285,FP_en_trop,TELEPHONE,=07.77.42.85.76,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00285,FP_en_trop,ADRESSE,R,nom=Nawal Saidi; mail=rimsaidi@gmail.com; tel=07.77.42.85.76; ville=Rabat
+test_ood-00286,FN_manque,TELEPHONE,06.54.95.41.94,nom=Meryem Naciri; mail=ahmed_tounsi30@hotmail.fr; tel=06.54.95.41.94; ville=Marrakech
+test_ood-00286,FP_en_trop,EMAIL,=,nom=Meryem Naciri; mail=ahmed_tounsi30@hotmail.fr; tel=06.54.95.41.94; ville=Marrakech
+test_ood-00286,FP_en_trop,TELEPHONE,=06.54.95.41.94,nom=Meryem Naciri; mail=ahmed_tounsi30@hotmail.fr; tel=06.54.95.41.94; ville=Marrakech
+test_ood-00287,FN_manque,PASSEPORT,AD7792476,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FN_manque,CIN,Y622352,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FN_manque,CARTE_BANCAIRE,5475-8756-3583-4658,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FP_en_trop,CIN,Y,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FP_en_trop,IBAN,7792476,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FP_en_trop,IBAN,5475-8756-3583-4658,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FP_en_trop,IBAN,622352,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00287,FP_en_trop,CIN,AD,"ID: Y622352
+PASS: AD7792476
+IBAN: MA60 1999 2490 0643 0828 3788 4905
+CARTE: 5475-8756-3583-4658"
+test_ood-00288,FN_manque,TELEPHONE,+212 7 49 80 12 01,nom=Hajar Laurent; mail=walid_saidi@protonmail.com; tel=+212 7 49 80 12 01; ville=Meknès
+test_ood-00288,FP_en_trop,EMAIL,=,nom=Hajar Laurent; mail=walid_saidi@protonmail.com; tel=+212 7 49 80 12 01; ville=Meknès
+test_ood-00288,FP_en_trop,TELEPHONE,=+212 7 49 80 12 01,nom=Hajar Laurent; mail=walid_saidi@protonmail.com; tel=+212 7 49 80 12 01; ville=Meknès
+test_ood-00290,FN_manque,TELEPHONE,+212 5 62 87 81 58,nom=Bilal Naciri; mail=antoine.tounsi22@entreprise.ma; tel=+212 5 62 87 81 58; ville=Tanger
+test_ood-00290,FP_en_trop,TELEPHONE,=+212 5 62 87 81 58,nom=Bilal Naciri; mail=antoine.tounsi22@entreprise.ma; tel=+212 5 62 87 81 58; ville=Tanger
+test_ood-00290,FP_en_trop,EMAIL,=,nom=Bilal Naciri; mail=antoine.tounsi22@entreprise.ma; tel=+212 5 62 87 81 58; ville=Tanger
+test_ood-00292,FN_manque,PASSEPORT,IW0991087,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FN_manque,CARTE_BANCAIRE,4536154589815414,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FN_manque,CIN,PV667610,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FP_en_trop,CIN,PV,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FP_en_trop,IBAN,W0991087,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FP_en_trop,IBAN,667610,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FP_en_trop,CIN,I,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00292,FP_en_trop,IBAN,4536154589815414,"ID: PV667610
+PASS: IW0991087
+IBAN: FR07 1752 9362 3897 7947 1919 609
+CARTE: 4536154589815414"
+test_ood-00294,FN_manque,PASSEPORT,BJ7412129,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FN_manque,CARTE_BANCAIRE,5880 2627 7545 7682,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FN_manque,CIN,S45770,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FP_en_trop,CIN,S,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FP_en_trop,IBAN,J7412129,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FP_en_trop,IBAN,5880 2627 7545 7682,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FP_en_trop,IBAN,45770,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00294,FP_en_trop,CIN,B,"ID: S45770
+PASS: BJ7412129
+IBAN: MA54431630080641277002757355
+CARTE: 5880 2627 7545 7682"
+test_ood-00298,FN_manque,MEDICAL,hépatite B,Résultat d'analyse pour Ilyas Naciri : hépatite B confirmé. Prochain contrôle à Marrakech le 26/12/2024.
+test_ood-00298,FP_en_trop,MEDICAL,hépatite B confirmé,Résultat d'analyse pour Ilyas Naciri : hépatite B confirmé. Prochain contrôle à Marrakech le 26/12/2024.
+test_ood-00299,FN_manque,EMAIL,ahmed_tounsi@hotmail.fr,nom=NACIRI Mohamed; mail=ahmed_tounsi@hotmail.fr; tel=05.81.92.52.91; ville=Paris
+test_ood-00299,FN_manque,TELEPHONE,05.81.92.52.91,nom=NACIRI Mohamed; mail=ahmed_tounsi@hotmail.fr; tel=05.81.92.52.91; ville=Paris
+test_ood-00299,FP_en_trop,EMAIL,=ahmed_tounsi@hotmail.fr,nom=NACIRI Mohamed; mail=ahmed_tounsi@hotmail.fr; tel=05.81.92.52.91; ville=Paris
+test_ood-00299,FP_en_trop,TELEPHONE,=05.81.92.52.91,nom=NACIRI Mohamed; mail=ahmed_tounsi@hotmail.fr; tel=05.81.92.52.91; ville=Paris

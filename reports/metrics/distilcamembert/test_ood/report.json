@@ -1,0 +1,98 @@
+{
+  "ADRESSE": {
+    "precision": 0.8461538461538461,
+    "recall": 1.0,
+    "f1-score": 0.9166666666666666,
+    "support": 33.0
+  },
+  "CARTE_BANCAIRE": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 37.0
+  },
+  "CIN": {
+    "precision": 0.030303030303030304,
+    "recall": 0.05405405405405406,
+    "f1-score": 0.03883495145631068,
+    "support": 37.0
+  },
+  "CNSS": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 33.0
+  },
+  "DATE_NAISSANCE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 64.0
+  },
+  "EMAIL": {
+    "precision": 0.6296296296296297,
+    "recall": 0.9107142857142857,
+    "f1-score": 0.7445255474452555,
+    "support": 56.0
+  },
+  "IBAN": {
+    "precision": 0.3850267379679144,
+    "recall": 1.0,
+    "f1-score": 0.555984555984556,
+    "support": 72.0
+  },
+  "IP": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 26.0
+  },
+  "MEDICAL": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 31.0
+  },
+  "NOM": {
+    "precision": 0.9957081545064378,
+    "recall": 1.0,
+    "f1-score": 0.9978494623655914,
+    "support": 232.0
+  },
+  "PASSEPORT": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 37.0
+  },
+  "PLAQUE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 31.0
+  },
+  "TELEPHONE": {
+    "precision": 0.4806201550387597,
+    "recall": 0.5794392523364486,
+    "f1-score": 0.5254237288135593,
+    "support": 107.0
+  },
+  "micro avg": {
+    "precision": 0.6141479099678456,
+    "recall": 0.7198492462311558,
+    "f1-score": 0.6628108733371891,
+    "support": 796.0
+  },
+  "macro avg": {
+    "precision": 0.48980319643073983,
+    "recall": 0.5803236609311375,
+    "f1-score": 0.5214834548255338,
+    "support": 796.0
+  },
+  "weighted avg": {
+    "precision": 0.6224323139093957,
+    "recall": 0.7198492462311558,
+    "f1-score": 0.6559455102306205,
+    "support": 796.0
+  }
+}

@@ -1,0 +1,3 @@
+id,erreur,type,span,texte
+test-00129,FN_manque,NOM,EL AMRANI Imane,"Mon fils EL AMRANI Imane, né le 08/12/1981, a été diagnostiqué Ventoline. Mon e-mail : youssef.benjelloun@hotmail.fr."
+test-00129,FP_en_trop,NOM,AMRANI Imane,"Mon fils EL AMRANI Imane, né le 08/12/1981, a été diagnostiqué Ventoline. Mon e-mail : youssef.benjelloun@hotmail.fr."

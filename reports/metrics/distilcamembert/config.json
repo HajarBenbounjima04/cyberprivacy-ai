@@ -1,0 +1,9 @@
+{
+  "model": "cmarkea/distilcamembert-base",
+  "name": "distilcamembert",
+  "data": "data/processed",
+  "epochs": 4,
+  "lr": 5e-05,
+  "batch": 16,
+  "seed": 42
+}
