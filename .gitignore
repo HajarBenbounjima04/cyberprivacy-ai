@@ -10,3 +10,4 @@ models/
 *.key
 *.log
 nohup.out
+*.tar.gz
