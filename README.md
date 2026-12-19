@@ -37,8 +37,8 @@ Résultats : `reports/metrics/` (P/R/F1 par entité, matrices de confusion, erre
 
 ## Modèle
 
-Les modèles (~500 Mo) ne sont pas dans Git. Téléchargement : **[LIEN À AJOUTER]**,
-puis décompresser dans `models/`. Modèle recommandé : **distilcamembert**.
+Les modèles (~500 Mo) ne sont pas dans Git. Télécharger [distilcamembert.tar.gz](https://github.com/HajarBenbounjima04/cyberprivacy-ai/releases/download/v0.1-ner/distilcamembert.tar.gz),
+puis, à la racine du projet : `tar xzf distilcamembert.tar.gz` (crée `models/distilcamembert/`). Modèle recommandé : **distilcamembert**.
 
 ## Utilisation (contrat pour les personnes 2 et 3)
 
