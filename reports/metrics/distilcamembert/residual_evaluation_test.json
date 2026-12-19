@@ -1,0 +1,4089 @@
+{
+  "documents": [
+    {
+      "id": "test-00000",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00001",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00002",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00003",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00004",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00005",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00006",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00007",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00008",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00009",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00010",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00011",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00012",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00013",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00014",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00015",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00016",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00017",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00018",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00019",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00020",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00021",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00022",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00023",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00024",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00025",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00026",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00027",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00028",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00029",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00030",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00031",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00032",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00033",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00034",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00035",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00036",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00037",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00038",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00039",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00040",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00041",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00042",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00043",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00044",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00045",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00046",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00047",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00048",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00049",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00050",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00051",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00052",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00053",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00054",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00055",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00056",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00057",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00058",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00059",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00060",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00061",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00062",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00063",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00064",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00065",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00066",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00067",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00068",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00069",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00070",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00071",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00072",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00073",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00074",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00075",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00076",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00077",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00078",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00079",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00080",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00081",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00082",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00083",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00084",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00085",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00086",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00087",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00088",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00089",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00090",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00091",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00092",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00093",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00094",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00095",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00096",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00097",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00098",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00099",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00100",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00101",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00102",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00103",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00104",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00105",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00106",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00107",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00108",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00109",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00110",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00111",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00112",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00113",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00114",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00115",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00116",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00117",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00118",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00119",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00120",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00121",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00122",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00123",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00124",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00125",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00126",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00127",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00128",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00129",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00130",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00131",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00132",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00133",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00134",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00135",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00136",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00137",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00138",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00139",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00140",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00141",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00142",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00143",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00144",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00145",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00146",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00147",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00148",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00149",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00150",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00151",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00152",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00153",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00154",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00155",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00156",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00157",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00158",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00159",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00160",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00161",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00162",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00163",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00164",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00165",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00166",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00167",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00168",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00169",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00170",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00171",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00172",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00173",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00174",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00175",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00176",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00177",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00178",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00179",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00180",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00181",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00182",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00183",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00184",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00185",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00186",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00187",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00188",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00189",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00190",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00191",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00192",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00193",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00194",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00195",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00196",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00197",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00198",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00199",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00200",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00201",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00202",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00203",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00204",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00205",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00206",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00207",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00208",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00209",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00210",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00211",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00212",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00213",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00214",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00215",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00216",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00217",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00218",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00219",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00220",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00221",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00222",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00223",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00224",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00225",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00226",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00227",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00228",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00229",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00230",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00231",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00232",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00233",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00234",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00235",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00236",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00237",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00238",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00239",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00240",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00241",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00242",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00243",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00244",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00245",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00246",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00247",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00248",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00249",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00250",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00251",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00252",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00253",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00254",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00255",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00256",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00257",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00258",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00259",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00260",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00261",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00262",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00263",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00264",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00265",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00266",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00267",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00268",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00269",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00270",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00271",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00272",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00273",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00274",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00275",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00276",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00277",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00278",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00279",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00280",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00281",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00282",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00283",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00284",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00285",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00286",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00287",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00288",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00289",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00290",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00291",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00292",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00293",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00294",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00295",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00296",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00297",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00298",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00299",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00300",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00301",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00302",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00303",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00304",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00305",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00306",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00307",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00308",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00309",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00310",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00311",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00312",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00313",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00314",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00315",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00316",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00317",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00318",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00319",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00320",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00321",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00322",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00323",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00324",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00325",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00326",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00327",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00328",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00329",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00330",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00331",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00332",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00333",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00334",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00335",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00336",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00337",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00338",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00339",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00340",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00341",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00342",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00343",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00344",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00345",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00346",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00347",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00348",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00349",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00350",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00351",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00352",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00353",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00354",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00355",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00356",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00357",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00358",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00359",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00360",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00361",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00362",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00363",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00364",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00365",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00366",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00367",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00368",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00369",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00370",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00371",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00372",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00373",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00374",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00375",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00376",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00377",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00378",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00379",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00380",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00381",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00382",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00383",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00384",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00385",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00386",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00387",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00388",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00389",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00390",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00391",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00392",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00393",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00394",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00395",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00396",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00397",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00398",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00399",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00400",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00401",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00402",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00403",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00404",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00405",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00406",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00407",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00408",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00409",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00410",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00411",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00412",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00413",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00414",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00415",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00416",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00417",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00418",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00419",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00420",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00421",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00422",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00423",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00424",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00425",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00426",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00427",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00428",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00429",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00430",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00431",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00432",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00433",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00434",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00435",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00436",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00437",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00438",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00439",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00440",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00441",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00442",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00443",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00444",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00445",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00446",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00447",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00448",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00449",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00450",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00451",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00452",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00453",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00454",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00455",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00456",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00457",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00458",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00459",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00460",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00461",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00462",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00463",
+      "annotated": 5,
+      "masked": 5,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00464",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00465",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00466",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00467",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00468",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00469",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00470",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00471",
+      "annotated": 1,
+      "masked": 1,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00472",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00473",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00474",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00475",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00476",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00477",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00478",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00479",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00480",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00481",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00482",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00483",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00484",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00485",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00486",
+      "annotated": 0,
+      "masked": 0,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00487",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00488",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00489",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00490",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00491",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00492",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00493",
+      "annotated": 4,
+      "masked": 4,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00494",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00495",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00496",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00497",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00498",
+      "annotated": 3,
+      "masked": 3,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    },
+    {
+      "id": "test-00499",
+      "annotated": 2,
+      "masked": 2,
+      "residual": 0,
+      "residual_entities": [],
+      "regex_allowed": true
+    }
+  ],
+  "total_annotated": 1344,
+  "masked": 1344,
+  "residual": 0,
+  "residual_rate_percent": 0.0,
+  "by_category": {
+    "ADRESSE": {
+      "annotated": 109,
+      "masked": 109,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "CARTE_BANCAIRE": {
+      "annotated": 48,
+      "masked": 48,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "CIN": {
+      "annotated": 66,
+      "masked": 66,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "CNSS": {
+      "annotated": 35,
+      "masked": 35,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "DATE_NAISSANCE": {
+      "annotated": 82,
+      "masked": 82,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "EMAIL": {
+      "annotated": 125,
+      "masked": 125,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "IBAN": {
+      "annotated": 75,
+      "masked": 75,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "IP": {
+      "annotated": 32,
+      "masked": 32,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "MEDICAL": {
+      "annotated": 147,
+      "masked": 147,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "NOM": {
+      "annotated": 403,
+      "masked": 403,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "PASSEPORT": {
+      "annotated": 26,
+      "masked": 26,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "PLAQUE": {
+      "annotated": 39,
+      "masked": 39,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    },
+    "TELEPHONE": {
+      "annotated": 157,
+      "masked": 157,
+      "residual": 0,
+      "residual_rate_percent": 0.0
+    }
+  },
+  "limitation": "Les entités manquées par le NER et non reconnues par les regex restent non masquées. Cette mesure n'est ni le rappel NER ni le taux de faux positifs; la regex médicale couvre uniquement le vocabulaire synthétique connu."
+}

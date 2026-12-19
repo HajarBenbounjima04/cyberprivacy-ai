@@ -1,0 +1,8 @@
+sample,prompt,answer,answer_present,preserved_tokens,tokens_in_document,possible_structured_residual,human_relevance_review
+exemple-1,A,"Contact : [EMAIL_1], téléphone : [TELEPHONE_1].",True,2,2,False,à évaluer
+exemple-1,B,"Les coordonnées mentionnées dans le document sont :
+
+- **Adresse e‑mail** : [EMAIL_1]  
+- **Numéro de téléphone** : [TELEPHONE_1]",True,2,2,False,à évaluer
+exemple-2,A,Le traitement n’est pas mentionné dans le document.,True,0,2,False,à évaluer
+exemple-2,B,Le traitement mentionné est : **[MEDICAL_1]**.,True,1,2,False,à évaluer
