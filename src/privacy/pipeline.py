@@ -3,7 +3,7 @@
 from dataclasses import dataclass, field
 from typing import Any
 
-from .llm_client import LLMError, OpenAICompatibleClient
+from .llm_client import LLMError, OllamaClient
 from .masking import mask_text
 from .prompts import PROMPTS
 from .residual_filter import ResidualCheck, check_residuals, regex_detections
@@ -50,14 +50,18 @@ def run_privacy_pipeline(text: str, question: str, entities: list[dict[str, Any]
         raise ValueError("prompt doit valoir 'A' ou 'B'")
     outbound = f"{prompt_text}\n\nDocument masqué:\n{doc.masked_text}\n\nQuestion masquée:\n{q.masked_text}"
     payload_check = check_residuals(outbound)
-    allowed = (not doc.rejected and not q.rejected and doc_check.allowed and
+    # Un chevauchement NER/regex est résolu par mask_text (la plus longue détection
+    # l'emporte) ; seul un span réellement invalide bloque l'envoi.
+    def invalid(rejected):
+        return [r for r in rejected if r.get("reason") == "détection invalide"]
+    allowed = (not invalid(doc.rejected) and not invalid(q.rejected) and doc_check.allowed and
                q_check.allowed and payload_check.allowed)
     result = PipelineResult(doc.masked_text, q.masked_text, doc.accepted,
                             doc_check, q_check, payload_check, allowed)
     if not allowed:
         result.errors.append("Envoi bloqué : détection invalide ou résidu détecté dans le contenu sortant.")
         return result
-    client = llm or OpenAICompatibleClient()
+    client = llm or OllamaClient()
     try:
         if hasattr(client, "complete"):
             result.answer = client.complete(prompt_text, doc.masked_text, q.masked_text)

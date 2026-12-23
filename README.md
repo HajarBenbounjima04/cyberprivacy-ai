@@ -14,6 +14,32 @@ pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 ```
 
+Sur Windows, activez l’environnement avec `.venv\Scripts\activate`, puis utilisez
+les mêmes commandes avec Python.
+
+## Application Streamlit
+
+À la racine du dépôt :
+
+```bash
+streamlit run app.py
+```
+
+## Parcours utilisateur
+
+1. Déposer : TXT, PDF textuel, texte collé ou dossier fictif dans `samples/`.
+2. Vérifier : données surlignées, classement des données à confirmer, correction
+   ou ajout manuel, niveau de risque, contrôle des résidus et validation humaine.
+3. Interroger ou exporter : l’utilisateur voit exactement ce que Ollama va
+   recevoir et confirme l’envoi. Les réponses affichent les vraies valeurs
+   uniquement localement par réidentification.
+4. Évaluer : métriques des deux modèles, détail par type, résidus et
+   comparaison des instructions A et B avec notation manuelle.
+
+Les exports disponibles sont le texte masqué, le rapport de masquage JSON et
+le résumé par type CSV. Ils ne contiennent pas les valeurs personnelles
+originales.
+
 ## Données
 
 Dataset synthétique 100 % fictif (français, 13 catégories) : voir `data/processed/DATASET_CARD.md`.
@@ -93,19 +119,26 @@ Les applications peuvent présenter le texte masqué à une personne pour
 validation avant l’export. L’interface de validation et l’export Streamlit
 relèvent de la partie 3.
 
-### Configuration Groq
+### Configuration Ollama locale
 
-Le client utilise une API compatible avec le format Chat Completions. Pour
-Groq, configurer les variables suivantes dans le terminal :
+Démarrez Ollama sur votre poste, puis installez le modèle utilisé par défaut :
 
 ```bash
-export CYBERPRIVACY_LLM_ENDPOINT="https://api.groq.com/openai/v1/chat/completions"
-export CYBERPRIVACY_LLM_MODEL="openai/gpt-oss-20b"
+ollama serve
+ollama pull llama3.2:3b
 ```
 
-La clé API doit être saisie de façon interactive et conservée dans la variable
-`CYBERPRIVACY_LLM_API_KEY`. Ne jamais inscrire cette clé dans le code ou dans
-Git. Pour un autre modèle Groq, utiliser son identifiant de modèle actuel.
+L’application utilise uniquement l’endpoint local
+`http://localhost:11434/v1/chat/completions` avec le modèle
+`llama3.2:3b`. Aucun appel externe ni aucune clé API n’est nécessaire.
+Vous pouvez aussi configurer les variables locales :
+
+```bash
+set CYBERPRIVACY_OLLAMA_ENDPOINT=http://localhost:11434/v1/chat/completions
+set CYBERPRIVACY_OLLAMA_MODEL=llama3.2:3b
+```
+
+Seuls les noms d’hôte `localhost` et `127.0.0.1` sont acceptés.
 
 ### Contrôle et limites
 
