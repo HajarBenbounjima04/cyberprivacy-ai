@@ -1,0 +1,9 @@
+Clinique Atlas - Compte rendu de consultation (document fictif)
+
+Patient : Karim El Idrissi, né le 02 mai 1975, N° CNSS 126901841.
+Adresse : 12 rue des Orangers, Agdal, 10090 Rabat. Téléphone : +212 661223344.
+
+Motif de la consultation : suivi d'un diabète de type 2 associé à une hypertension artérielle.
+Traitement en cours : Metformine 850 mg, matin et soir. Le patient signale une allergie à la pénicilline.
+
+Conclusion : état stable. Le patient sera revu dans trois mois pour un contrôle de la glycémie.

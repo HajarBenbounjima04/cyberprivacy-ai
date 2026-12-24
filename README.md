@@ -4,7 +4,9 @@ Détection et masquage des données personnelles avant leur utilisation par un L
 Ce dépôt contient la partie 1 (données et modèle NER) et la partie 2 (masquage,
 contrôle des résidus et appel au LLM).
 
-## Installation (Ubuntu)
+## Installation
+
+### Linux
 
 ```bash
 git clone git@github.com:HajarBenbounjima04/cyberprivacy-ai.git
@@ -13,6 +15,77 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 ```
+
+Sur Windows, créez et activez l’environnement avec PowerShell :
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+Le fichier `requirements.txt` contient les dépendances de l’application, des
+scripts d’entraînement et d’évaluation, des tests et de l’API locale utilisée
+par l’extension.
+
+## Lancement de l’application
+
+Installez Ollama et assurez-vous que le service fonctionne. Sur Linux, si le
+service n’est pas déjà démarré, lancez `ollama serve` dans un terminal dédié.
+L’application de bureau Ollama démarre généralement le service automatiquement
+sur Windows.
+
+Téléchargez une fois le modèle de chat :
+
+```bash
+ollama pull llama3.2:3b
+```
+
+Dans un autre terminal, depuis la racine du projet et avec l’environnement
+Python activé :
+
+```bash
+streamlit run app.py
+```
+
+L’application accepte le texte collé, les fichiers TXT et les PDF contenant
+du texte. Les PDF scannés (images) ne sont pas traités par OCR.
+
+## Parcours utilisateur
+
+1. Déposer : TXT, PDF textuel, texte collé ou dossier fictif dans `samples/`.
+2. Vérifier : données surlignées, classement des données à confirmer, correction
+   ou ajout manuel, niveau de risque, contrôle des résidus et validation humaine.
+3. Interroger ou exporter : l’utilisateur voit exactement ce que Ollama va
+   recevoir et confirme l’envoi. Les réponses affichent les vraies valeurs
+   uniquement localement par réidentification.
+4. Évaluer : métriques des deux modèles, détail par type, résidus et
+   comparaison des instructions A et B avec notation manuelle.
+
+Les exports disponibles sont le texte masqué, le rapport de masquage JSON et
+le résumé par type CSV. Ils ne contiennent pas les valeurs personnelles
+originales.
+
+## Extension de navigateur (bonus)
+
+L’extension Chrome analyse le texte saisi dans son panneau via l’API locale.
+Ses dépendances sont déjà incluses dans `requirements.txt`.
+
+1. Depuis la racine du projet, installez les dépendances avec
+   `python -m pip install -r requirements.txt`.
+2. Lancez `python api.py`, puis copiez le jeton affiché.
+3. Dans Chrome, ouvrez `chrome://extensions`, activez le mode développeur,
+   cliquez sur « Charger l’extension non empaquetée » et sélectionnez le
+   dossier `extension/`.
+4. Ouvrez l’extension, collez le jeton, saisissez le texte à analyser, relisez
+   le texte masqué, cochez la confirmation puis copiez-le.
+
+Pour une démonstration sans le modèle NER, définissez
+`$env:CYBERPRIVACY_RULES_ONLY="1"` dans PowerShell avant `python api.py`.
+Dans ce mode, les noms et adresses ne sont pas détectés.
+
+L’extension ne lit pas le contenu saisi sur les sites et ne prend pas en charge
+l’import de documents. Aucune détection n’est parfaite.
 
 ## Données
 
@@ -37,8 +110,16 @@ Résultats : `reports/metrics/` (P/R/F1 par entité, matrices de confusion, erre
 
 ## Modèle
 
-Les modèles (~500 Mo) ne sont pas dans Git. Télécharger [distilcamembert.tar.gz](https://github.com/HajarBenbounjima04/cyberprivacy-ai/releases/download/v0.1-ner/distilcamembert.tar.gz),
-puis, à la racine du projet : `tar xzf distilcamembert.tar.gz` (crée `models/distilcamembert/`). Modèle recommandé : **distilcamembert**.
+Le modèle recommandé est **DistilCamemBERT**. Il est inclus dans l’archive de
+remise sous `models/distilcamembert/`. Dans un clone Git, téléchargez
+[distilcamembert.tar.gz](https://github.com/HajarBenbounjima04/cyberprivacy-ai/releases/download/v0.1-ner/distilcamembert.tar.gz),
+puis extrayez-le à la racine du projet :
+
+```bash
+tar xzf distilcamembert.tar.gz
+```
+
+Cette commande crée `models/distilcamembert/`.
 
 ## Utilisation (contrat pour les personnes 2 et 3)
 
@@ -89,23 +170,40 @@ else:
 
 `PipelineResult` expose le texte et la question masqués, les entités retenues,
 les résultats des contrôles, le statut `allowed`, la réponse et les erreurs.
-Les applications peuvent présenter le texte masqué à une personne pour
-validation avant l’export. L’interface de validation et l’export Streamlit
-relèvent de la partie 3.
+L’application Streamlit présente le texte masqué pour validation humaine avant
+l’envoi au LLM ou l’export. La table locale associant les balises aux valeurs
+originales n’est pas envoyée au modèle.
 
-### Configuration Groq
+### Configuration Ollama locale
 
-Le client utilise une API compatible avec le format Chat Completions. Pour
-Groq, configurer les variables suivantes dans le terminal :
+Démarrez le service Ollama si nécessaire, puis téléchargez le modèle utilisé
+par défaut :
 
 ```bash
-export CYBERPRIVACY_LLM_ENDPOINT="https://api.groq.com/openai/v1/chat/completions"
-export CYBERPRIVACY_LLM_MODEL="openai/gpt-oss-20b"
+ollama pull llama3.2:3b
 ```
 
-La clé API doit être saisie de façon interactive et conservée dans la variable
-`CYBERPRIVACY_LLM_API_KEY`. Ne jamais inscrire cette clé dans le code ou dans
-Git. Pour un autre modèle Groq, utiliser son identifiant de modèle actuel.
+L’application utilise uniquement l’endpoint local
+`http://localhost:11434/v1/chat/completions` avec le modèle
+`llama3.2:3b`. Aucun appel à un fournisseur distant ni aucune clé API n’est
+nécessaire. Groq n’est pas intégré dans cette version. Pour modifier les
+valeurs par défaut, configurez les variables locales.
+
+PowerShell :
+
+```powershell
+$env:CYBERPRIVACY_OLLAMA_ENDPOINT="http://localhost:11434/v1/chat/completions"
+$env:CYBERPRIVACY_OLLAMA_MODEL="llama3.2:3b"
+```
+
+Linux :
+
+```bash
+export CYBERPRIVACY_OLLAMA_ENDPOINT=http://localhost:11434/v1/chat/completions
+export CYBERPRIVACY_OLLAMA_MODEL=llama3.2:3b
+```
+
+Seuls les noms d’hôte `localhost` et `127.0.0.1` sont acceptés.
 
 ### Contrôle et limites
 

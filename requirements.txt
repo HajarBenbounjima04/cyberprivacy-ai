@@ -10,3 +10,7 @@ matplotlib
 jupyter
 pytest
 protobuf
+streamlit>=1.57
+pypdf
+fastapi
+uvicorn
