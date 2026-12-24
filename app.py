@@ -130,7 +130,7 @@ banner_slot, steps_slot = st.empty(), st.empty()
 if detector_error:
     st.error(detector_error)
 
-tab1, tab2, tab3, tab4 = st.tabs(["① Déposer", "② Vérifier", "③ Interroger ou exporter", "📊 Évaluation (jury)"])
+tab1, tab2, tab3, tab4 = st.tabs(["① Déposer", "② Vérifier", "③ Interroger ou exporter", "📊 Évaluation"])
 
 # ---------------------------------------------------------------- ① Déposer
 with tab1:

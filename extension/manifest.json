@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "CyberPrivacy AI",
+  "version": "1.0",
+  "description": "Masque les données personnelles d'un prompt avant de le copier.",
+  "permissions": ["sidePanel"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "CyberPrivacy AI" }
+}

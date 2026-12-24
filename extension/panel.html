@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>CyberPrivacy AI</title>
+<style>
+body{font:14px system-ui,sans-serif;margin:14px;color:#1c1e21}
+textarea,input,select{width:100%;box-sizing:border-box;padding:8px;margin:4px 0;border:1px solid #d5d8dd;border-radius:8px}
+button{width:100%;padding:9px;margin:6px 0;border:0;border-radius:8px;background:#2f6b78;color:#fff;cursor:pointer}
+button:disabled{background:#b8c4c7;cursor:default}
+label{display:block;margin:4px 0} label input{width:auto;margin-right:6px}
+pre{white-space:pre-wrap;background:#f1f2f4;padding:10px;border-radius:8px}
+#status{font-weight:600}
+</style></head><body>
+<h3>🛡️ CyberPrivacy AI</h3>
+<input id="token" type="password" placeholder="Jeton affiché par api.py">
+<textarea id="text" rows="7" placeholder="Saisissez votre prompt ici, pas sur le site de l'IA"></textarea>
+<button id="analyze">Analyser</button>
+<div id="status"></div>
+<div id="result" hidden>
+  <div id="entities"></div>
+  <input id="value" placeholder="Donnée oubliée (texte exact)">
+  <select id="label"></select>
+  <button id="add">Ajouter et masquer</button>
+  <pre id="masked"></pre>
+  <label><input id="reviewed" type="checkbox">J'ai relu la version masquée</label>
+  <button id="copy" disabled>Copier le texte masqué</button>
+</div>
+<script src="panel.js"></script>
+</body></html>

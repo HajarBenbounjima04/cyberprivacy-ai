@@ -69,6 +69,15 @@ def run_privacy_pipeline(text: str, question: str, entities: list[dict[str, Any]
             result.answer = client(prompt_text, doc.masked_text, q.masked_text)
         if not isinstance(result.answer, str) or not result.answer.strip():
             raise LLMError("Le modèle a renvoyé une réponse vide ou invalide.")
+        # Vérifier que la réponse du LLM ne contient pas de données sensibles
+        answer_check = check_residuals(result.answer)
+
+        if not answer_check.allowed:
+            result.answer = None
+            result.errors.append(
+                "Réponse bloquée : des données sensibles potentielles "
+                "ont été détectées dans la réponse du LLM."
+            )
     except Exception as exc:
         # Do not expose arbitrary provider exception text; it may contain prompts.
         result.answer = None
